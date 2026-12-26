@@ -28,5 +28,5 @@ Analyze appointment attendance patterns to identify scheduling and patient engag
 - Investigate departments with elevated no-show rates.
 - Monitor scheduling trends and patient attendance.
 
-## Data Disclaimer
-This independent, AI-assisted portfolio project uses synthetic healthcare data. No real patient records or employer data were used.
+## ## Data Disclaimer
+This project uses synthetic healthcare data for professional portfolio demonstration purposes. No actual patient information, protected health information (PHI), or confidential employer data was used.
