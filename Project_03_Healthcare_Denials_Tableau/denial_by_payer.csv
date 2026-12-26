@@ -1,0 +1,4 @@
+payer_type,adjudicated_claims,denied_claims,denial_rate
+Commercial,849,107,0.12603062426383982
+Medicaid,510,81,0.1588235294117647
+Medicare Advantage,328,39,0.11890243902439024
