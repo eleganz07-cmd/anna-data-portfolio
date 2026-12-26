@@ -1,4 +1,32 @@
-
 # Healthcare Appointment & No-Show Analysis
 
-A healthcare analytics project using Google Sheets and synthetic appointment data to investigate patient no-show rates and scheduling trends.
+## Business Objective
+Analyze appointment attendance patterns to identify scheduling and patient engagement improvement opportunities.
+
+## Tools Used
+- Google Sheets
+- Data cleaning
+- KPI reporting
+- Statistical summaries
+- Data visualization
+
+## Key Findings
+- 720 synthetic appointments analyzed
+- 633 eligible appointments
+- 104 no-shows
+- 16.4% overall no-show rate
+- Orthopedics had the highest observed no-show rate at 21.9%
+
+## Dashboard Preview
+![Appointment Analysis](workbook_summary_preview.png)
+
+## Project Workbook
+[Download the analysis workbook](Appointment_NoShow_Analysis.xlsx)
+
+## Recommendations
+- Evaluate appointment reminder effectiveness.
+- Investigate departments with elevated no-show rates.
+- Monitor scheduling trends and patient attendance.
+
+## Data Disclaimer
+This independent, AI-assisted portfolio project uses synthetic healthcare data. No real patient records or employer data were used.
