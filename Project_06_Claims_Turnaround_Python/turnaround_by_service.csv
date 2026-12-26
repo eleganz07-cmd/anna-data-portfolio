@@ -1,0 +1,4 @@
+service_type,claim_count,median_weekdays,p90_weekdays,within_target_rate
+Inpatient,171,8.0,16.0,0.21637426900584794
+Outpatient,588,5.0,11.0,0.6496598639455783
+Professional,928,4.0,10.0,0.7295258620689655
