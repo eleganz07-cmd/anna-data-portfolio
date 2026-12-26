@@ -1,0 +1,4 @@
+payer_type,claims,allowed_amount,total_paid,overpaid_claims,underpaid_claims,positive_variance,negative_variance
+Commercial,742,1258491.62,1270487.97,26,8,13333.43,1337.08
+Medicaid,429,710446.9,716892.51,17,8,8287.71,1842.1
+Medicare Advantage,289,489097.78,495974.21,6,4,8148.49,1272.06

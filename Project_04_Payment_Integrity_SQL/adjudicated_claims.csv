@@ -1,0 +1,1461 @@
+claim_id,payer_type,service_type,allowed_amount,adjudication_date
+HC-00002,Medicaid,Professional,1166.13,2026-09-09
+HC-00003,Medicaid,Professional,554.12,2026-01-09
+HC-00005,Commercial,Professional,555.5,2026-08-22
+HC-00006,Medicare Advantage,Outpatient,817.38,2026-10-10
+HC-00007,Medicare Advantage,Professional,725.19,2026-06-29
+HC-00008,Commercial,Professional,440.29,2026-07-22
+HC-00009,Medicaid,Professional,1228.32,2026-01-27
+HC-00010,Commercial,Professional,60.38,2026-02-06
+HC-00011,Commercial,Professional,147.03,2026-11-19
+HC-00012,Medicare Advantage,Professional,331.67,2026-11-15
+HC-00013,Medicaid,Professional,342.22,2026-06-14
+HC-00014,Medicaid,Professional,492.7,2026-10-07
+HC-00015,Medicare Advantage,Professional,284.86,2026-06-30
+HC-00017,Commercial,Professional,93.58,2026-08-10
+HC-00020,Medicaid,Outpatient,2233.21,2026-08-12
+HC-00021,Commercial,Outpatient,2111.06,2026-06-12
+HC-00022,Commercial,Outpatient,1174.44,2026-06-10
+HC-00024,Commercial,Outpatient,498.48,2026-02-09
+HC-00025,Commercial,Outpatient,3584.79,2026-10-21
+HC-00026,Commercial,Outpatient,2593.29,2026-04-13
+HC-00027,Medicaid,Professional,428.73,2026-01-11
+HC-00028,Medicaid,Professional,297.43,2026-01-20
+HC-00029,Commercial,Professional,490.42,2026-01-17
+HC-00030,Medicaid,Professional,489.13,2026-09-30
+HC-00031,Medicare Advantage,Outpatient,905.57,2026-06-21
+HC-00032,Medicare Advantage,Professional,241.32,2026-04-28
+HC-00033,Commercial,Outpatient,4291.09,2026-11-10
+HC-00034,Commercial,Professional,130.42,2026-10-13
+HC-00035,Commercial,Outpatient,1716.72,2026-10-21
+HC-00037,Medicaid,Professional,288.84,2026-01-21
+HC-00038,Medicaid,Professional,168.37,2026-10-28
+HC-00039,Commercial,Outpatient,960.3,2026-05-13
+HC-00040,Commercial,Professional,356.24,2026-09-15
+HC-00041,Commercial,Professional,521.82,2026-09-08
+HC-00043,Medicaid,Professional,209.96,2026-07-26
+HC-00044,Commercial,Professional,488.36,2026-02-23
+HC-00045,Commercial,Outpatient,4504.17,2026-04-30
+HC-00046,Medicaid,Professional,522.22,2026-04-28
+HC-00047,Medicaid,Outpatient,1611.0,2026-05-16
+HC-00048,Commercial,Professional,663.16,2026-03-30
+HC-00049,Commercial,Outpatient,1314.2,2026-09-23
+HC-00051,Medicaid,Professional,508.23,2026-11-18
+HC-00055,Medicaid,Professional,491.2,2026-06-06
+HC-00056,Medicaid,Professional,440.25,2026-09-22
+HC-00057,Medicaid,Professional,1142.55,2026-09-03
+HC-00058,Commercial,Professional,342.9,2026-05-21
+HC-00059,Medicare Advantage,Professional,824.86,2026-10-15
+HC-00061,Commercial,Outpatient,928.33,2026-08-27
+HC-00062,Commercial,Professional,390.43,2026-02-12
+HC-00063,Medicaid,Outpatient,2855.75,2026-09-27
+HC-00066,Medicare Advantage,Professional,680.7,2026-09-06
+HC-00067,Commercial,Professional,741.35,2026-06-17
+HC-00068,Commercial,Professional,419.37,2026-07-07
+HC-00069,Medicare Advantage,Professional,775.45,2026-07-29
+HC-00070,Medicaid,Professional,409.15,2026-06-14
+HC-00071,Medicaid,Outpatient,1508.99,2026-10-29
+HC-00073,Commercial,Professional,1013.33,2026-10-14
+HC-00074,Medicaid,Outpatient,1279.28,2026-08-13
+HC-00075,Medicare Advantage,Inpatient,1148.22,2026-03-13
+HC-00076,Commercial,Professional,628.29,2026-06-24
+HC-00077,Medicaid,Professional,399.57,2026-09-17
+HC-00078,Medicaid,Professional,514.0,2026-06-22
+HC-00080,Medicare Advantage,Professional,303.93,2026-09-22
+HC-00082,Commercial,Inpatient,2303.24,2026-06-19
+HC-00083,Commercial,Professional,327.01,2026-02-02
+HC-00084,Commercial,Outpatient,405.65,2026-09-30
+HC-00085,Commercial,Professional,197.46,2026-02-10
+HC-00086,Medicare Advantage,Professional,465.78,2026-08-27
+HC-00087,Commercial,Professional,512.22,2026-05-16
+HC-00088,Commercial,Professional,269.87,2026-06-27
+HC-00089,Medicare Advantage,Outpatient,4017.0,2026-04-24
+HC-00090,Medicare Advantage,Professional,241.48,2026-09-10
+HC-00091,Commercial,Outpatient,1728.33,2026-04-09
+HC-00093,Medicaid,Outpatient,1948.07,2026-03-26
+HC-00095,Commercial,Professional,299.72,2026-09-24
+HC-00097,Commercial,Professional,2475.65,2026-10-20
+HC-00098,Commercial,Professional,305.51,2026-11-18
+HC-00099,Medicare Advantage,Professional,153.8,2026-07-31
+HC-00100,Commercial,Outpatient,4301.06,2026-08-08
+HC-00101,Medicare Advantage,Outpatient,894.19,2026-05-21
+HC-00102,Medicaid,Outpatient,5575.21,2026-09-10
+HC-00103,Medicaid,Outpatient,1738.05,2026-03-26
+HC-00104,Commercial,Professional,562.15,2026-05-06
+HC-00106,Medicaid,Professional,887.54,2026-08-17
+HC-00107,Medicaid,Inpatient,4926.39,2026-03-14
+HC-00108,Commercial,Professional,456.36,2026-08-11
+HC-00110,Medicare Advantage,Outpatient,2077.13,2026-01-06
+HC-00111,Commercial,Professional,335.15,2026-07-26
+HC-00112,Medicaid,Professional,525.84,2026-04-11
+HC-00113,Commercial,Inpatient,7385.23,2026-11-24
+HC-00114,Commercial,Inpatient,7551.84,2026-04-24
+HC-00116,Medicare Advantage,Outpatient,1274.83,2026-11-14
+HC-00117,Medicaid,Outpatient,2386.82,2026-08-08
+HC-00119,Medicaid,Professional,331.84,2026-08-21
+HC-00120,Commercial,Outpatient,1300.91,2026-04-17
+HC-00121,Commercial,Outpatient,2861.08,2026-03-28
+HC-00122,Medicaid,Professional,811.92,2026-11-07
+HC-00123,Commercial,Outpatient,847.86,2026-01-20
+HC-00124,Medicaid,Inpatient,5957.0,2026-04-12
+HC-00125,Commercial,Professional,241.36,2026-11-08
+HC-00126,Medicare Advantage,Professional,135.47,2026-07-08
+HC-00128,Commercial,Outpatient,2892.61,2026-06-23
+HC-00130,Commercial,Professional,134.52,2026-02-18
+HC-00131,Commercial,Outpatient,2736.41,2026-01-17
+HC-00133,Commercial,Professional,1320.55,2026-03-10
+HC-00134,Commercial,Outpatient,2821.49,2026-04-02
+HC-00135,Medicare Advantage,Professional,80.12,2026-10-13
+HC-00136,Commercial,Outpatient,1569.25,2026-07-08
+HC-00137,Commercial,Professional,166.96,2026-05-07
+HC-00139,Commercial,Inpatient,1078.51,2026-03-19
+HC-00140,Commercial,Professional,614.37,2026-02-07
+HC-00142,Commercial,Professional,401.76,2026-10-28
+HC-00143,Commercial,Professional,797.69,2026-04-19
+HC-00144,Medicaid,Outpatient,2618.71,2026-03-18
+HC-00145,Medicare Advantage,Inpatient,9545.91,2026-06-23
+HC-00146,Commercial,Outpatient,3492.56,2026-08-13
+HC-00147,Commercial,Professional,130.64,2026-11-01
+HC-00148,Commercial,Outpatient,385.32,2026-02-08
+HC-00149,Commercial,Professional,660.75,2026-08-14
+HC-00150,Commercial,Outpatient,986.3,2026-08-06
+HC-00152,Medicaid,Professional,130.22,2026-08-22
+HC-00153,Medicaid,Professional,287.11,2026-10-03
+HC-00155,Medicaid,Outpatient,4394.47,2026-07-02
+HC-00156,Commercial,Outpatient,606.67,2026-03-31
+HC-00157,Commercial,Professional,569.67,2026-03-06
+HC-00158,Medicare Advantage,Professional,908.38,2026-05-18
+HC-00159,Commercial,Professional,319.23,2026-11-19
+HC-00160,Medicaid,Outpatient,3715.17,2026-05-25
+HC-00161,Medicare Advantage,Professional,859.29,2026-09-22
+HC-00162,Commercial,Outpatient,583.45,2026-01-30
+HC-00163,Commercial,Outpatient,2445.9,2026-10-27
+HC-00164,Commercial,Inpatient,7736.4,2026-03-10
+HC-00166,Medicare Advantage,Professional,865.12,2026-08-10
+HC-00168,Medicare Advantage,Professional,526.78,2026-01-23
+HC-00169,Medicare Advantage,Outpatient,3032.43,2026-11-27
+HC-00170,Medicaid,Professional,314.52,2026-04-11
+HC-00173,Commercial,Outpatient,1854.78,2026-04-09
+HC-00174,Medicare Advantage,Outpatient,1536.67,2026-02-10
+HC-00175,Medicaid,Inpatient,1863.62,2026-09-25
+HC-00177,Medicaid,Professional,370.95,2026-03-25
+HC-00178,Commercial,Professional,410.55,2026-10-14
+HC-00180,Medicaid,Outpatient,944.69,2026-09-04
+HC-00181,Commercial,Outpatient,3076.92,2026-10-05
+HC-00182,Commercial,Outpatient,1222.29,2026-02-06
+HC-00183,Commercial,Outpatient,1049.69,2026-09-30
+HC-00185,Medicaid,Inpatient,4680.7,2026-06-15
+HC-00186,Medicaid,Outpatient,1665.38,2026-05-24
+HC-00187,Commercial,Outpatient,1535.23,2026-10-14
+HC-00188,Medicaid,Outpatient,1973.47,2026-08-27
+HC-00189,Medicare Advantage,Outpatient,2065.1,2026-04-04
+HC-00190,Commercial,Outpatient,2199.21,2026-05-26
+HC-00192,Medicaid,Outpatient,3367.07,2026-04-27
+HC-00194,Commercial,Professional,318.29,2026-11-23
+HC-00196,Commercial,Professional,296.05,2026-09-12
+HC-00197,Medicaid,Professional,151.46,2026-09-10
+HC-00199,Medicare Advantage,Professional,270.23,2026-03-07
+HC-00200,Medicare Advantage,Outpatient,1793.28,2026-01-27
+HC-00201,Commercial,Outpatient,3660.54,2026-09-21
+HC-00203,Commercial,Professional,405.08,2026-10-13
+HC-00205,Medicare Advantage,Professional,809.76,2026-07-27
+HC-00206,Commercial,Outpatient,935.31,2026-09-27
+HC-00207,Commercial,Professional,554.72,2026-10-15
+HC-00208,Medicare Advantage,Professional,266.36,2026-06-22
+HC-00209,Medicaid,Professional,332.17,2026-11-18
+HC-00210,Commercial,Professional,283.83,2026-08-05
+HC-00211,Commercial,Outpatient,1246.14,2026-02-22
+HC-00212,Medicare Advantage,Outpatient,2199.76,2026-09-18
+HC-00214,Medicaid,Professional,298.94,2026-08-29
+HC-00215,Commercial,Outpatient,1684.64,2026-07-03
+HC-00216,Commercial,Inpatient,3295.87,2026-06-03
+HC-00217,Medicaid,Outpatient,5586.05,2026-03-08
+HC-00218,Commercial,Professional,211.43,2026-10-17
+HC-00220,Medicare Advantage,Inpatient,3415.02,2026-08-26
+HC-00221,Commercial,Inpatient,3787.76,2026-02-19
+HC-00223,Commercial,Inpatient,9144.93,2026-03-27
+HC-00224,Medicare Advantage,Professional,123.84,2026-07-28
+HC-00225,Medicaid,Professional,759.73,2026-01-31
+HC-00226,Commercial,Professional,1628.91,2026-04-10
+HC-00227,Medicaid,Professional,111.51,2026-05-03
+HC-00228,Medicaid,Professional,128.88,2026-07-06
+HC-00229,Commercial,Professional,282.18,2026-04-15
+HC-00230,Commercial,Outpatient,2294.28,2026-08-04
+HC-00231,Commercial,Professional,162.18,2026-01-23
+HC-00232,Medicaid,Inpatient,9297.96,2026-03-24
+HC-00233,Commercial,Outpatient,879.16,2026-10-10
+HC-00234,Commercial,Outpatient,449.34,2026-06-14
+HC-00235,Medicaid,Professional,578.56,2026-08-15
+HC-00236,Medicaid,Professional,344.46,2026-09-25
+HC-00237,Commercial,Professional,231.42,2026-09-10
+HC-00238,Medicaid,Inpatient,5126.48,2026-09-12
+HC-00240,Medicare Advantage,Outpatient,817.59,2026-04-16
+HC-00241,Medicare Advantage,Outpatient,3555.7,2026-07-20
+HC-00242,Medicare Advantage,Outpatient,2575.26,2026-01-13
+HC-00243,Commercial,Professional,303.81,2026-07-27
+HC-00245,Commercial,Outpatient,2552.62,2026-07-22
+HC-00246,Commercial,Professional,681.33,2026-03-17
+HC-00248,Medicaid,Outpatient,6160.62,2026-09-16
+HC-00249,Commercial,Outpatient,2248.95,2026-04-19
+HC-00251,Commercial,Professional,1380.96,2026-03-16
+HC-00252,Medicare Advantage,Outpatient,2855.09,2026-05-05
+HC-00253,Medicaid,Outpatient,1755.94,2026-01-13
+HC-00254,Commercial,Outpatient,1245.89,2026-01-19
+HC-00255,Medicare Advantage,Outpatient,650.53,2026-02-23
+HC-00256,Commercial,Outpatient,1164.64,2026-04-11
+HC-00257,Medicare Advantage,Professional,891.68,2026-03-21
+HC-00258,Medicare Advantage,Professional,411.95,2026-01-17
+HC-00259,Commercial,Professional,279.27,2026-03-26
+HC-00260,Medicaid,Outpatient,2789.49,2026-04-27
+HC-00262,Commercial,Professional,183.43,2026-08-20
+HC-00264,Medicare Advantage,Professional,125.68,2026-03-22
+HC-00265,Commercial,Professional,397.55,2026-05-16
+HC-00267,Medicare Advantage,Professional,331.57,2026-03-02
+HC-00269,Medicare Advantage,Outpatient,835.22,2026-06-27
+HC-00270,Medicaid,Outpatient,1194.73,2026-09-28
+HC-00272,Medicare Advantage,Professional,346.96,2026-03-01
+HC-00273,Commercial,Professional,781.32,2026-10-07
+HC-00274,Medicare Advantage,Professional,1484.57,2026-06-27
+HC-00275,Medicaid,Outpatient,1859.97,2026-10-11
+HC-00276,Commercial,Professional,224.36,2026-07-19
+HC-00277,Medicaid,Professional,270.82,2026-09-13
+HC-00278,Commercial,Professional,225.99,2026-04-08
+HC-00279,Medicaid,Outpatient,1666.97,2026-02-27
+HC-00281,Medicare Advantage,Professional,183.82,2026-11-30
+HC-00282,Medicaid,Professional,341.13,2026-10-13
+HC-00283,Commercial,Outpatient,3443.51,2026-01-17
+HC-00284,Commercial,Outpatient,9519.92,2026-09-19
+HC-00285,Commercial,Outpatient,818.17,2026-10-28
+HC-00286,Medicaid,Outpatient,1859.79,2026-01-24
+HC-00287,Commercial,Outpatient,2193.18,2026-10-20
+HC-00288,Medicaid,Outpatient,1167.26,2026-11-23
+HC-00289,Medicaid,Professional,61.98,2026-07-20
+HC-00290,Medicaid,Outpatient,2292.89,2026-07-27
+HC-00291,Commercial,Professional,300.02,2026-02-04
+HC-00292,Commercial,Professional,193.34,2026-08-18
+HC-00293,Medicaid,Professional,703.54,2026-02-26
+HC-00294,Commercial,Outpatient,2622.77,2026-09-11
+HC-00295,Commercial,Outpatient,1331.18,2026-01-24
+HC-00296,Medicaid,Outpatient,1308.09,2026-06-16
+HC-00297,Commercial,Professional,178.69,2026-11-25
+HC-00299,Medicaid,Professional,275.61,2026-09-03
+HC-00300,Commercial,Outpatient,2107.62,2026-04-27
+HC-00302,Commercial,Professional,1012.48,2026-07-14
+HC-00303,Medicaid,Outpatient,1349.35,2026-09-13
+HC-00304,Medicaid,Professional,465.38,2026-11-15
+HC-00305,Medicaid,Professional,322.94,2026-09-10
+HC-00306,Commercial,Professional,268.35,2026-08-22
+HC-00307,Medicaid,Inpatient,9185.86,2026-06-11
+HC-00308,Commercial,Professional,442.18,2026-06-12
+HC-00309,Commercial,Professional,811.12,2026-01-10
+HC-00310,Medicaid,Professional,779.54,2026-09-07
+HC-00311,Commercial,Professional,265.29,2026-06-12
+HC-00312,Medicare Advantage,Inpatient,7853.57,2026-09-22
+HC-00314,Commercial,Professional,669.94,2026-07-02
+HC-00316,Medicaid,Professional,425.1,2026-10-17
+HC-00317,Medicare Advantage,Professional,84.24,2026-03-12
+HC-00318,Medicaid,Professional,1712.42,2026-03-19
+HC-00320,Medicaid,Outpatient,1056.94,2026-04-28
+HC-00322,Medicare Advantage,Professional,959.03,2026-09-30
+HC-00323,Commercial,Outpatient,1407.03,2026-11-01
+HC-00325,Commercial,Professional,348.59,2026-07-11
+HC-00326,Medicare Advantage,Outpatient,1639.79,2026-03-17
+HC-00328,Commercial,Professional,175.78,2026-02-11
+HC-00329,Medicaid,Professional,307.63,2026-07-05
+HC-00331,Medicaid,Professional,425.48,2026-05-02
+HC-00332,Commercial,Professional,1788.45,2026-07-16
+HC-00333,Medicaid,Professional,605.43,2026-11-15
+HC-00334,Commercial,Professional,463.96,2026-01-08
+HC-00335,Medicaid,Professional,392.37,2026-08-27
+HC-00336,Medicare Advantage,Professional,326.58,2026-09-16
+HC-00338,Medicaid,Professional,481.61,2026-10-20
+HC-00339,Commercial,Professional,290.36,2026-09-08
+HC-00340,Commercial,Outpatient,1170.04,2026-06-04
+HC-00341,Medicaid,Outpatient,1760.54,2026-08-26
+HC-00342,Medicaid,Professional,155.18,2026-01-29
+HC-00343,Commercial,Professional,882.13,2026-06-26
+HC-00345,Commercial,Professional,757.95,2026-06-02
+HC-00348,Medicaid,Professional,180.03,2026-08-24
+HC-00349,Medicare Advantage,Outpatient,5637.47,2026-07-10
+HC-00352,Commercial,Outpatient,1991.97,2026-09-06
+HC-00353,Commercial,Professional,705.92,2026-05-15
+HC-00354,Commercial,Inpatient,5824.64,2026-04-05
+HC-00355,Medicare Advantage,Inpatient,3146.92,2026-10-04
+HC-00358,Commercial,Outpatient,4356.14,2026-11-20
+HC-00359,Commercial,Outpatient,719.35,2026-05-16
+HC-00360,Medicaid,Inpatient,5521.12,2026-04-11
+HC-00361,Commercial,Outpatient,1217.93,2026-07-14
+HC-00363,Commercial,Professional,1480.9,2026-01-18
+HC-00364,Commercial,Inpatient,5465.01,2026-09-25
+HC-00365,Commercial,Professional,207.5,2026-08-11
+HC-00366,Commercial,Professional,1581.26,2026-01-06
+HC-00368,Commercial,Professional,438.19,2026-04-08
+HC-00369,Medicare Advantage,Professional,171.3,2026-07-04
+HC-00370,Commercial,Outpatient,1105.08,2026-05-29
+HC-00371,Medicare Advantage,Outpatient,3066.65,2026-04-06
+HC-00373,Medicaid,Professional,524.86,2026-07-11
+HC-00374,Commercial,Professional,181.3,2026-07-12
+HC-00375,Commercial,Professional,197.31,2026-04-25
+HC-00377,Commercial,Professional,178.08,2026-06-14
+HC-00378,Medicaid,Outpatient,589.26,2026-07-10
+HC-00379,Commercial,Inpatient,2857.01,2026-06-29
+HC-00380,Medicaid,Professional,514.44,2026-03-12
+HC-00381,Commercial,Professional,918.89,2026-02-11
+HC-00382,Medicaid,Outpatient,1685.83,2026-11-07
+HC-00383,Commercial,Professional,674.08,2026-01-22
+HC-00385,Commercial,Professional,245.09,2026-04-13
+HC-00386,Commercial,Outpatient,3712.65,2026-02-01
+HC-00387,Medicaid,Outpatient,470.18,2026-04-02
+HC-00389,Commercial,Outpatient,1454.93,2026-05-02
+HC-00390,Commercial,Outpatient,2060.87,2026-02-27
+HC-00391,Medicaid,Outpatient,1188.45,2026-04-07
+HC-00392,Medicare Advantage,Professional,639.2,2026-09-18
+HC-00394,Medicaid,Professional,383.87,2026-10-09
+HC-00395,Commercial,Professional,818.33,2026-07-26
+HC-00396,Medicare Advantage,Outpatient,842.12,2026-11-16
+HC-00397,Commercial,Professional,1051.5,2026-01-12
+HC-00398,Commercial,Professional,716.42,2026-08-19
+HC-00399,Medicaid,Professional,906.94,2026-09-28
+HC-00400,Medicaid,Outpatient,967.1,2026-04-17
+HC-00401,Medicaid,Inpatient,1823.96,2026-02-05
+HC-00402,Commercial,Professional,1286.58,2026-09-19
+HC-00403,Medicaid,Outpatient,1688.64,2026-05-03
+HC-00404,Medicare Advantage,Outpatient,1903.66,2026-05-16
+HC-00405,Medicaid,Inpatient,28518.76,2026-04-08
+HC-00406,Medicaid,Outpatient,414.14,2026-04-21
+HC-00407,Commercial,Outpatient,1072.73,2026-11-10
+HC-00408,Medicare Advantage,Professional,200.66,2026-02-04
+HC-00409,Medicare Advantage,Professional,1034.81,2026-01-08
+HC-00410,Medicaid,Inpatient,6343.16,2026-11-21
+HC-00411,Commercial,Professional,872.29,2026-11-24
+HC-00412,Medicaid,Professional,214.19,2026-10-21
+HC-00413,Commercial,Professional,1127.19,2026-01-27
+HC-00414,Commercial,Professional,282.72,2026-05-08
+HC-00415,Commercial,Professional,210.69,2026-05-21
+HC-00416,Medicaid,Outpatient,3448.59,2026-02-09
+HC-00417,Medicare Advantage,Professional,3333.83,2026-05-09
+HC-00418,Commercial,Inpatient,5850.17,2026-10-01
+HC-00419,Commercial,Professional,276.0,2026-04-12
+HC-00420,Commercial,Outpatient,531.4,2026-11-07
+HC-00422,Medicaid,Inpatient,8846.04,2026-07-16
+HC-00423,Commercial,Professional,1357.99,2026-03-14
+HC-00424,Medicare Advantage,Professional,637.24,2026-02-14
+HC-00425,Commercial,Outpatient,322.95,2026-06-03
+HC-00427,Commercial,Outpatient,2268.33,2026-08-02
+HC-00428,Medicare Advantage,Professional,191.25,2026-04-14
+HC-00430,Commercial,Outpatient,1431.92,2026-03-23
+HC-00431,Commercial,Outpatient,450.15,2026-07-14
+HC-00432,Medicare Advantage,Outpatient,1855.68,2026-06-25
+HC-00434,Commercial,Professional,1104.19,2026-03-10
+HC-00437,Medicaid,Professional,673.49,2026-07-31
+HC-00439,Medicaid,Inpatient,12493.9,2026-09-17
+HC-00440,Medicaid,Professional,761.22,2026-03-21
+HC-00442,Medicaid,Inpatient,2616.06,2026-02-02
+HC-00443,Commercial,Professional,262.24,2026-09-22
+HC-00444,Medicare Advantage,Professional,312.2,2026-01-23
+HC-00446,Commercial,Professional,597.93,2026-04-28
+HC-00447,Commercial,Professional,946.17,2026-03-31
+HC-00449,Commercial,Professional,75.06,2026-04-07
+HC-00450,Commercial,Outpatient,1672.69,2026-08-06
+HC-00452,Commercial,Inpatient,3280.46,2026-03-16
+HC-00453,Medicaid,Professional,310.34,2026-02-23
+HC-00454,Commercial,Outpatient,979.87,2026-03-04
+HC-00455,Commercial,Outpatient,1464.61,2026-02-21
+HC-00456,Medicaid,Outpatient,5725.06,2026-08-30
+HC-00457,Commercial,Professional,1154.82,2026-07-18
+HC-00458,Medicaid,Inpatient,5831.9,2026-10-27
+HC-00459,Commercial,Outpatient,699.86,2026-08-01
+HC-00460,Commercial,Outpatient,2414.51,2026-10-04
+HC-00461,Medicare Advantage,Professional,446.39,2026-11-20
+HC-00462,Medicaid,Professional,194.59,2026-10-05
+HC-00463,Commercial,Professional,609.41,2026-04-22
+HC-00464,Commercial,Inpatient,5580.75,2026-01-25
+HC-00465,Commercial,Professional,645.56,2026-09-03
+HC-00466,Commercial,Outpatient,2600.41,2026-05-16
+HC-00467,Medicare Advantage,Outpatient,4612.23,2026-09-11
+HC-00468,Medicare Advantage,Professional,165.33,2026-09-15
+HC-00469,Medicaid,Outpatient,1668.2,2026-07-13
+HC-00470,Medicaid,Outpatient,396.4,2026-08-11
+HC-00471,Medicaid,Outpatient,938.94,2026-05-20
+HC-00472,Commercial,Professional,710.73,2026-08-22
+HC-00473,Commercial,Inpatient,3607.08,2026-03-09
+HC-00474,Commercial,Outpatient,6474.15,2026-03-01
+HC-00475,Commercial,Professional,264.08,2026-10-27
+HC-00476,Medicaid,Outpatient,3554.37,2026-11-07
+HC-00477,Medicare Advantage,Outpatient,1696.37,2026-01-10
+HC-00478,Medicaid,Professional,249.93,2026-09-25
+HC-00479,Commercial,Professional,725.53,2026-02-12
+HC-00480,Medicare Advantage,Outpatient,589.02,2026-05-25
+HC-00481,Commercial,Professional,540.46,2026-10-10
+HC-00483,Medicaid,Professional,231.25,2026-09-27
+HC-00484,Commercial,Outpatient,2818.37,2026-04-30
+HC-00486,Commercial,Professional,562.76,2026-07-25
+HC-00487,Commercial,Professional,267.95,2026-11-21
+HC-00488,Commercial,Outpatient,799.28,2026-09-29
+HC-00489,Commercial,Outpatient,1995.57,2026-06-01
+HC-00490,Medicare Advantage,Outpatient,696.09,2026-11-04
+HC-00491,Commercial,Professional,727.78,2026-05-13
+HC-00492,Medicaid,Professional,744.35,2026-04-11
+HC-00495,Medicaid,Inpatient,8289.57,2026-07-09
+HC-00496,Medicare Advantage,Professional,632.55,2026-03-19
+HC-00497,Medicaid,Outpatient,2324.55,2026-09-21
+HC-00498,Medicare Advantage,Outpatient,1856.16,2026-03-06
+HC-00499,Medicaid,Professional,54.68,2026-03-30
+HC-00500,Commercial,Professional,864.95,2026-03-19
+HC-00501,Medicare Advantage,Professional,107.14,2026-08-11
+HC-00502,Commercial,Professional,472.47,2026-02-16
+HC-00504,Commercial,Outpatient,1228.74,2026-04-16
+HC-00505,Commercial,Professional,288.43,2026-04-15
+HC-00506,Commercial,Professional,506.73,2026-11-10
+HC-00507,Medicaid,Professional,847.31,2026-01-18
+HC-00508,Medicaid,Professional,369.53,2026-11-29
+HC-00509,Medicaid,Inpatient,7373.48,2026-08-23
+HC-00511,Medicaid,Professional,273.68,2026-01-11
+HC-00512,Medicaid,Professional,172.62,2026-06-04
+HC-00513,Medicaid,Professional,400.48,2026-04-10
+HC-00514,Commercial,Outpatient,869.64,2026-03-29
+HC-00515,Medicaid,Professional,440.3,2026-06-19
+HC-00516,Commercial,Outpatient,1194.42,2026-11-01
+HC-00517,Commercial,Professional,154.71,2026-05-19
+HC-00518,Medicaid,Outpatient,1111.3,2026-11-24
+HC-00520,Medicaid,Professional,499.94,2026-01-16
+HC-00521,Commercial,Inpatient,2310.71,2026-01-16
+HC-00522,Medicare Advantage,Professional,960.51,2026-09-11
+HC-00523,Medicare Advantage,Professional,279.89,2026-08-15
+HC-00524,Commercial,Professional,215.56,2026-10-10
+HC-00525,Commercial,Professional,637.99,2026-08-24
+HC-00526,Medicaid,Professional,682.71,2026-01-13
+HC-00527,Commercial,Professional,316.73,2026-04-19
+HC-00528,Commercial,Outpatient,390.14,2026-06-15
+HC-00529,Commercial,Professional,153.97,2026-05-06
+HC-00530,Medicaid,Professional,680.34,2026-06-29
+HC-00531,Medicaid,Outpatient,1336.18,2026-06-06
+HC-00532,Commercial,Outpatient,3284.63,2026-11-09
+HC-00533,Commercial,Outpatient,1319.84,2026-11-09
+HC-00534,Commercial,Professional,485.09,2026-04-23
+HC-00535,Commercial,Outpatient,3775.43,2026-02-21
+HC-00536,Commercial,Professional,719.95,2026-02-03
+HC-00537,Commercial,Outpatient,2267.72,2026-08-30
+HC-00538,Medicaid,Professional,245.67,2026-08-09
+HC-00540,Commercial,Professional,716.31,2026-07-26
+HC-00541,Commercial,Outpatient,2275.09,2026-08-12
+HC-00543,Medicaid,Outpatient,2012.48,2026-06-29
+HC-00544,Commercial,Inpatient,1710.04,2026-08-20
+HC-00545,Medicare Advantage,Professional,632.44,2026-05-16
+HC-00546,Commercial,Professional,394.07,2026-01-28
+HC-00547,Medicaid,Inpatient,9007.04,2026-04-18
+HC-00549,Commercial,Professional,350.2,2026-11-09
+HC-00550,Medicaid,Professional,353.04,2026-10-23
+HC-00552,Medicare Advantage,Professional,699.04,2026-09-19
+HC-00554,Commercial,Outpatient,1419.91,2026-03-03
+HC-00555,Commercial,Professional,3420.61,2026-09-22
+HC-00557,Medicaid,Professional,469.09,2026-09-27
+HC-00558,Commercial,Outpatient,2133.28,2026-10-10
+HC-00560,Medicaid,Professional,650.85,2026-07-17
+HC-00561,Medicaid,Professional,220.5,2026-10-07
+HC-00562,Medicare Advantage,Professional,156.77,2026-08-03
+HC-00563,Commercial,Professional,222.78,2026-05-24
+HC-00565,Medicare Advantage,Professional,507.47,2026-06-16
+HC-00566,Commercial,Inpatient,2346.04,2026-03-18
+HC-00567,Commercial,Professional,605.7,2026-08-23
+HC-00569,Commercial,Professional,672.63,2026-04-23
+HC-00570,Medicaid,Professional,391.88,2026-07-06
+HC-00571,Medicaid,Professional,349.29,2026-08-09
+HC-00573,Commercial,Professional,416.36,2026-11-10
+HC-00576,Commercial,Professional,1055.26,2026-05-12
+HC-00577,Commercial,Outpatient,693.09,2026-02-25
+HC-00578,Commercial,Professional,283.06,2026-03-07
+HC-00579,Medicare Advantage,Outpatient,1061.78,2026-03-06
+HC-00580,Medicare Advantage,Professional,351.86,2026-03-19
+HC-00581,Commercial,Outpatient,1651.21,2026-08-28
+HC-00582,Medicaid,Professional,94.6,2026-07-05
+HC-00583,Medicare Advantage,Professional,411.6,2026-10-06
+HC-00585,Commercial,Professional,784.17,2026-06-19
+HC-00586,Commercial,Professional,896.15,2026-01-14
+HC-00587,Medicare Advantage,Professional,237.93,2026-08-23
+HC-00588,Commercial,Professional,1284.69,2026-10-20
+HC-00589,Commercial,Inpatient,7829.28,2026-04-12
+HC-00590,Commercial,Outpatient,1656.93,2026-10-22
+HC-00591,Commercial,Outpatient,1835.72,2026-09-21
+HC-00592,Medicare Advantage,Professional,866.99,2026-05-08
+HC-00594,Commercial,Outpatient,788.04,2026-04-10
+HC-00595,Commercial,Outpatient,3444.1,2026-02-22
+HC-00596,Commercial,Professional,142.24,2026-06-24
+HC-00597,Commercial,Professional,581.08,2026-11-13
+HC-00598,Commercial,Outpatient,1098.61,2026-05-22
+HC-00599,Commercial,Outpatient,1838.35,2026-02-23
+HC-00600,Medicare Advantage,Professional,1302.77,2026-05-01
+HC-00601,Commercial,Outpatient,497.33,2026-07-06
+HC-00602,Commercial,Professional,196.12,2026-01-11
+HC-00603,Medicaid,Inpatient,14900.58,2026-11-05
+HC-00604,Medicaid,Professional,126.18,2026-04-09
+HC-00605,Medicaid,Outpatient,573.28,2026-07-07
+HC-00606,Commercial,Outpatient,3541.28,2026-03-08
+HC-00607,Medicaid,Professional,466.32,2026-03-19
+HC-00609,Medicare Advantage,Professional,682.39,2026-03-11
+HC-00610,Medicaid,Outpatient,713.1,2026-11-30
+HC-00612,Commercial,Outpatient,775.82,2026-04-14
+HC-00613,Commercial,Professional,788.95,2026-07-09
+HC-00615,Commercial,Inpatient,2694.45,2026-04-06
+HC-00619,Commercial,Inpatient,3468.66,2026-02-13
+HC-00620,Medicare Advantage,Professional,158.66,2026-02-06
+HC-00621,Medicaid,Professional,293.72,2026-04-12
+HC-00623,Medicare Advantage,Outpatient,2019.27,2026-06-16
+HC-00624,Commercial,Inpatient,12837.37,2026-07-27
+HC-00625,Medicaid,Inpatient,2192.32,2026-08-03
+HC-00626,Commercial,Professional,209.55,2026-03-06
+HC-00627,Medicaid,Professional,320.16,2026-10-25
+HC-00628,Medicare Advantage,Outpatient,1513.21,2026-03-09
+HC-00629,Commercial,Professional,790.88,2026-04-02
+HC-00630,Medicare Advantage,Inpatient,3812.0,2026-02-24
+HC-00631,Medicaid,Outpatient,1373.93,2026-06-05
+HC-00632,Medicare Advantage,Professional,1075.77,2026-06-08
+HC-00633,Medicaid,Professional,316.45,2026-05-26
+HC-00634,Medicare Advantage,Professional,399.1,2026-01-17
+HC-00635,Medicare Advantage,Professional,290.45,2026-11-29
+HC-00636,Commercial,Inpatient,23578.49,2026-09-08
+HC-00637,Commercial,Outpatient,1168.53,2026-11-24
+HC-00638,Medicare Advantage,Professional,205.41,2026-09-19
+HC-00639,Commercial,Professional,306.91,2026-08-14
+HC-00640,Medicaid,Professional,840.05,2026-05-16
+HC-00641,Medicaid,Inpatient,11684.11,2026-06-22
+HC-00643,Medicare Advantage,Professional,122.28,2026-11-22
+HC-00645,Commercial,Professional,738.51,2026-07-27
+HC-00646,Medicaid,Outpatient,771.98,2026-10-16
+HC-00648,Commercial,Professional,323.17,2026-05-05
+HC-00649,Medicaid,Professional,156.38,2026-05-02
+HC-00650,Commercial,Professional,1341.64,2026-06-07
+HC-00651,Commercial,Inpatient,9276.26,2026-08-07
+HC-00652,Medicaid,Outpatient,1447.15,2026-07-08
+HC-00653,Commercial,Professional,465.12,2026-07-23
+HC-00655,Commercial,Outpatient,852.29,2026-06-06
+HC-00656,Medicaid,Outpatient,921.44,2026-07-07
+HC-00657,Medicaid,Professional,560.82,2026-02-06
+HC-00658,Commercial,Professional,376.0,2026-02-06
+HC-00660,Medicare Advantage,Professional,761.88,2026-03-02
+HC-00662,Commercial,Professional,1357.36,2026-09-29
+HC-00663,Medicaid,Inpatient,2795.59,2026-05-28
+HC-00664,Commercial,Professional,546.84,2026-08-25
+HC-00665,Commercial,Outpatient,1605.12,2026-02-19
+HC-00666,Medicaid,Inpatient,11804.39,2026-04-10
+HC-00668,Medicare Advantage,Professional,134.11,2026-07-13
+HC-00670,Commercial,Professional,190.61,2026-11-09
+HC-00671,Commercial,Outpatient,3290.24,2026-08-27
+HC-00672,Medicaid,Professional,557.67,2026-09-20
+HC-00673,Medicare Advantage,Outpatient,2543.53,2026-06-14
+HC-00674,Commercial,Outpatient,612.27,2026-08-12
+HC-00675,Commercial,Outpatient,1626.67,2026-07-02
+HC-00676,Medicare Advantage,Outpatient,988.94,2026-02-24
+HC-00678,Commercial,Inpatient,1182.45,2026-04-19
+HC-00679,Commercial,Professional,210.55,2026-11-24
+HC-00680,Medicare Advantage,Inpatient,13317.68,2026-09-14
+HC-00681,Medicare Advantage,Outpatient,702.73,2026-09-21
+HC-00682,Commercial,Professional,611.13,2026-03-26
+HC-00683,Commercial,Outpatient,1824.57,2026-09-11
+HC-00684,Medicaid,Professional,494.4,2026-05-06
+HC-00685,Medicare Advantage,Professional,181.34,2026-11-26
+HC-00686,Medicaid,Outpatient,312.31,2026-02-01
+HC-00687,Commercial,Professional,302.08,2026-07-10
+HC-00688,Medicaid,Outpatient,546.9,2026-11-29
+HC-00689,Medicaid,Outpatient,726.18,2026-06-17
+HC-00690,Commercial,Professional,534.69,2026-07-03
+HC-00691,Medicaid,Professional,213.46,2026-10-15
+HC-00692,Commercial,Professional,713.54,2026-05-30
+HC-00693,Medicaid,Professional,577.15,2026-04-24
+HC-00695,Medicare Advantage,Professional,194.81,2026-07-27
+HC-00696,Commercial,Professional,328.81,2026-08-20
+HC-00697,Medicaid,Professional,335.79,2026-01-25
+HC-00698,Commercial,Professional,266.7,2026-03-10
+HC-00699,Commercial,Professional,311.47,2026-02-19
+HC-00701,Commercial,Professional,558.05,2026-01-20
+HC-00703,Medicaid,Professional,332.06,2026-05-20
+HC-00705,Commercial,Professional,359.68,2026-02-23
+HC-00706,Commercial,Outpatient,7581.92,2026-03-17
+HC-00707,Medicaid,Outpatient,837.1,2026-10-28
+HC-00709,Medicaid,Inpatient,2377.2,2026-04-22
+HC-00710,Commercial,Professional,199.87,2026-01-26
+HC-00713,Medicare Advantage,Professional,530.25,2026-09-19
+HC-00714,Medicare Advantage,Professional,947.26,2026-05-12
+HC-00716,Medicaid,Professional,222.45,2026-06-17
+HC-00717,Medicaid,Professional,782.13,2026-05-21
+HC-00719,Commercial,Outpatient,4790.24,2026-04-19
+HC-00720,Medicaid,Outpatient,1307.35,2026-07-16
+HC-00721,Commercial,Professional,721.79,2026-03-30
+HC-00722,Commercial,Professional,309.79,2026-07-14
+HC-00724,Commercial,Inpatient,14829.22,2026-02-23
+HC-00725,Commercial,Inpatient,2700.36,2026-01-23
+HC-00727,Medicaid,Professional,207.58,2026-05-27
+HC-00728,Commercial,Professional,308.63,2026-10-27
+HC-00729,Medicare Advantage,Professional,823.97,2026-08-09
+HC-00731,Commercial,Professional,402.63,2026-05-29
+HC-00732,Commercial,Outpatient,3107.19,2026-05-08
+HC-00733,Medicaid,Inpatient,3165.03,2026-06-13
+HC-00734,Medicare Advantage,Inpatient,3459.98,2026-03-31
+HC-00736,Commercial,Inpatient,8408.46,2026-08-12
+HC-00737,Medicaid,Professional,161.62,2026-11-08
+HC-00738,Medicaid,Professional,309.71,2026-07-03
+HC-00739,Commercial,Professional,271.63,2026-09-16
+HC-00740,Medicare Advantage,Professional,461.02,2026-01-11
+HC-00741,Medicare Advantage,Professional,386.95,2026-03-18
+HC-00742,Medicaid,Professional,130.37,2026-08-08
+HC-00744,Commercial,Inpatient,3990.64,2026-02-08
+HC-00745,Medicaid,Outpatient,935.07,2026-09-20
+HC-00746,Commercial,Professional,565.94,2026-02-08
+HC-00747,Medicaid,Outpatient,1075.32,2026-05-16
+HC-00748,Commercial,Professional,202.78,2026-09-05
+HC-00749,Commercial,Outpatient,897.63,2026-11-16
+HC-00750,Commercial,Professional,617.33,2026-03-02
+HC-00751,Medicare Advantage,Professional,444.89,2026-11-22
+HC-00752,Medicaid,Outpatient,771.96,2026-06-30
+HC-00754,Commercial,Inpatient,2871.8,2026-09-04
+HC-00755,Medicare Advantage,Professional,767.81,2026-02-23
+HC-00756,Commercial,Professional,173.12,2026-07-21
+HC-00757,Medicaid,Professional,175.62,2026-03-15
+HC-00760,Medicare Advantage,Professional,432.9,2026-02-15
+HC-00761,Commercial,Professional,529.74,2026-11-06
+HC-00763,Medicare Advantage,Professional,303.43,2026-10-18
+HC-00764,Commercial,Professional,1303.45,2026-06-06
+HC-00765,Medicaid,Professional,322.98,2026-11-12
+HC-00766,Medicaid,Professional,198.47,2026-05-23
+HC-00767,Commercial,Professional,306.67,2026-01-18
+HC-00768,Commercial,Professional,926.39,2026-10-17
+HC-00769,Medicaid,Inpatient,16020.81,2026-04-02
+HC-00770,Commercial,Professional,1327.85,2026-10-26
+HC-00771,Medicare Advantage,Outpatient,832.03,2026-06-22
+HC-00772,Commercial,Professional,433.6,2026-01-21
+HC-00773,Medicaid,Professional,644.72,2026-10-19
+HC-00776,Commercial,Professional,335.96,2026-11-23
+HC-00777,Medicaid,Outpatient,2009.44,2026-07-04
+HC-00778,Medicare Advantage,Outpatient,2154.97,2026-08-23
+HC-00779,Medicare Advantage,Professional,1999.24,2026-08-21
+HC-00780,Commercial,Inpatient,2626.32,2026-08-11
+HC-00781,Medicare Advantage,Professional,339.26,2026-08-29
+HC-00782,Medicare Advantage,Outpatient,2545.72,2026-09-14
+HC-00783,Medicare Advantage,Professional,1112.7,2026-02-07
+HC-00784,Medicare Advantage,Outpatient,1604.06,2026-07-01
+HC-00785,Commercial,Outpatient,1438.22,2026-03-21
+HC-00786,Commercial,Professional,875.74,2026-10-28
+HC-00787,Commercial,Outpatient,1125.86,2026-03-07
+HC-00789,Medicare Advantage,Professional,668.94,2026-02-21
+HC-00791,Commercial,Professional,169.04,2026-09-16
+HC-00792,Medicare Advantage,Professional,1734.36,2026-06-24
+HC-00793,Commercial,Inpatient,3385.76,2026-04-01
+HC-00794,Medicaid,Professional,380.93,2026-04-27
+HC-00796,Commercial,Professional,582.0,2026-08-22
+HC-00797,Medicaid,Outpatient,1103.03,2026-11-12
+HC-00798,Commercial,Outpatient,1629.78,2026-11-28
+HC-00799,Commercial,Professional,438.92,2026-08-12
+HC-00801,Commercial,Outpatient,938.36,2026-02-04
+HC-00802,Commercial,Inpatient,3709.23,2026-11-02
+HC-00803,Medicaid,Professional,352.87,2026-06-17
+HC-00804,Medicaid,Professional,399.45,2026-11-28
+HC-00805,Commercial,Outpatient,731.94,2026-07-09
+HC-00808,Commercial,Professional,127.29,2026-05-13
+HC-00809,Medicaid,Outpatient,1292.42,2026-05-16
+HC-00810,Medicare Advantage,Professional,449.82,2026-06-10
+HC-00811,Medicaid,Professional,251.45,2026-07-05
+HC-00812,Commercial,Professional,653.76,2026-06-20
+HC-00813,Commercial,Outpatient,2505.13,2026-11-28
+HC-00814,Medicare Advantage,Professional,596.39,2026-01-30
+HC-00815,Medicaid,Professional,1075.94,2026-08-10
+HC-00816,Medicare Advantage,Outpatient,4023.08,2026-05-17
+HC-00817,Medicaid,Professional,629.22,2026-11-16
+HC-00819,Commercial,Inpatient,5575.65,2026-01-26
+HC-00820,Commercial,Outpatient,4529.37,2026-11-06
+HC-00821,Medicare Advantage,Professional,258.06,2026-10-25
+HC-00823,Medicare Advantage,Outpatient,3172.67,2026-01-22
+HC-00824,Commercial,Inpatient,3094.61,2026-02-23
+HC-00825,Commercial,Outpatient,1264.14,2026-06-02
+HC-00826,Commercial,Professional,332.15,2026-08-11
+HC-00827,Commercial,Professional,658.01,2026-10-09
+HC-00828,Commercial,Inpatient,4951.49,2026-02-20
+HC-00830,Medicare Advantage,Inpatient,7433.39,2026-08-25
+HC-00831,Commercial,Professional,283.35,2026-02-18
+HC-00832,Medicare Advantage,Professional,447.74,2026-11-28
+HC-00833,Commercial,Inpatient,5092.71,2026-08-09
+HC-00834,Commercial,Professional,562.4,2026-10-26
+HC-00835,Commercial,Professional,89.07,2026-11-18
+HC-00836,Medicaid,Professional,249.61,2026-03-22
+HC-00838,Medicaid,Outpatient,771.9,2026-06-05
+HC-00839,Commercial,Professional,570.44,2026-08-17
+HC-00840,Commercial,Professional,544.21,2026-11-26
+HC-00841,Medicare Advantage,Professional,371.49,2026-01-17
+HC-00842,Medicare Advantage,Outpatient,673.83,2026-05-28
+HC-00844,Commercial,Professional,360.14,2026-06-09
+HC-00845,Medicaid,Professional,585.18,2026-04-24
+HC-00847,Commercial,Outpatient,699.46,2026-01-12
+HC-00848,Medicaid,Inpatient,6915.2,2026-08-31
+HC-00849,Medicare Advantage,Professional,524.12,2026-01-27
+HC-00850,Medicaid,Professional,140.43,2026-01-19
+HC-00852,Commercial,Professional,220.77,2026-09-27
+HC-00853,Commercial,Professional,881.81,2026-07-26
+HC-00854,Medicaid,Outpatient,7582.06,2026-09-06
+HC-00855,Commercial,Professional,230.96,2026-11-09
+HC-00856,Medicare Advantage,Outpatient,1183.01,2026-10-09
+HC-00858,Commercial,Professional,477.2,2026-09-08
+HC-00859,Medicare Advantage,Inpatient,10113.64,2026-09-27
+HC-00860,Commercial,Outpatient,959.56,2026-08-30
+HC-00861,Medicare Advantage,Outpatient,1820.33,2026-06-09
+HC-00862,Medicare Advantage,Professional,654.86,2026-07-15
+HC-00863,Medicare Advantage,Outpatient,5977.97,2026-02-21
+HC-00864,Medicaid,Outpatient,2005.52,2026-08-27
+HC-00865,Commercial,Professional,482.63,2026-05-03
+HC-00866,Medicaid,Outpatient,970.9,2026-05-02
+HC-00867,Medicaid,Inpatient,2767.8,2026-07-30
+HC-00868,Medicaid,Inpatient,5704.8,2026-09-30
+HC-00869,Medicaid,Professional,302.16,2026-08-13
+HC-00870,Commercial,Outpatient,2889.96,2026-02-11
+HC-00871,Medicaid,Professional,465.23,2026-11-18
+HC-00872,Commercial,Outpatient,1077.21,2026-05-08
+HC-00873,Medicare Advantage,Professional,1029.58,2026-08-30
+HC-00874,Commercial,Professional,235.77,2026-09-03
+HC-00876,Medicare Advantage,Outpatient,1377.34,2026-03-15
+HC-00877,Medicaid,Professional,239.22,2026-02-03
+HC-00878,Medicare Advantage,Inpatient,6160.65,2026-06-26
+HC-00879,Commercial,Outpatient,921.28,2026-01-20
+HC-00880,Commercial,Outpatient,1829.87,2026-07-14
+HC-00881,Commercial,Outpatient,2072.23,2026-09-09
+HC-00882,Medicaid,Professional,602.45,2026-09-24
+HC-00884,Commercial,Outpatient,877.17,2026-04-27
+HC-00885,Commercial,Outpatient,1045.69,2026-01-12
+HC-00886,Commercial,Inpatient,20890.58,2026-05-16
+HC-00887,Commercial,Professional,233.82,2026-05-22
+HC-00889,Commercial,Outpatient,1834.13,2026-09-18
+HC-00890,Medicare Advantage,Outpatient,1265.44,2026-06-14
+HC-00891,Medicare Advantage,Outpatient,1029.5,2026-01-10
+HC-00892,Commercial,Professional,490.06,2026-06-13
+HC-00895,Medicare Advantage,Professional,246.65,2026-01-29
+HC-00896,Medicaid,Professional,362.4,2026-08-28
+HC-00897,Medicaid,Outpatient,5052.55,2026-02-09
+HC-00898,Medicaid,Inpatient,3660.83,2026-05-18
+HC-00899,Commercial,Outpatient,2803.69,2026-07-21
+HC-00900,Medicaid,Professional,646.89,2026-07-27
+HC-00901,Medicare Advantage,Professional,741.82,2026-08-25
+HC-00902,Commercial,Professional,798.25,2026-09-02
+HC-00903,Medicare Advantage,Professional,332.7,2026-04-11
+HC-00905,Medicare Advantage,Professional,445.17,2026-04-11
+HC-00907,Medicare Advantage,Inpatient,10670.21,2026-02-18
+HC-00909,Medicare Advantage,Outpatient,1922.08,2026-06-05
+HC-00910,Commercial,Professional,961.75,2026-06-23
+HC-00911,Medicare Advantage,Outpatient,1462.14,2026-02-25
+HC-00912,Commercial,Outpatient,2152.44,2026-08-04
+HC-00913,Medicare Advantage,Outpatient,1405.61,2026-08-03
+HC-00914,Commercial,Outpatient,3632.26,2026-01-30
+HC-00915,Medicaid,Professional,425.37,2026-01-20
+HC-00916,Medicaid,Inpatient,3147.37,2026-04-25
+HC-00917,Commercial,Professional,312.06,2026-07-20
+HC-00918,Commercial,Professional,173.9,2026-11-04
+HC-00919,Medicaid,Professional,241.64,2026-11-26
+HC-00921,Medicare Advantage,Professional,137.96,2026-02-21
+HC-00922,Commercial,Professional,978.88,2026-04-28
+HC-00924,Commercial,Professional,1662.49,2026-06-17
+HC-00925,Medicare Advantage,Professional,249.8,2026-06-12
+HC-00926,Commercial,Outpatient,812.03,2026-08-18
+HC-00927,Commercial,Professional,406.48,2026-11-20
+HC-00928,Medicare Advantage,Professional,431.55,2026-11-28
+HC-00929,Commercial,Professional,437.78,2026-04-05
+HC-00930,Medicare Advantage,Outpatient,2054.21,2026-08-07
+HC-00931,Medicare Advantage,Outpatient,2447.47,2026-03-24
+HC-00932,Commercial,Professional,755.44,2026-05-01
+HC-00933,Commercial,Professional,429.86,2026-06-26
+HC-00934,Commercial,Professional,89.09,2026-04-09
+HC-00935,Commercial,Professional,910.47,2026-04-25
+HC-00936,Medicare Advantage,Outpatient,1126.05,2026-07-04
+HC-00937,Medicare Advantage,Inpatient,15158.12,2026-06-17
+HC-00938,Medicare Advantage,Outpatient,4684.17,2026-03-26
+HC-00939,Medicaid,Outpatient,3214.94,2026-08-04
+HC-00940,Commercial,Outpatient,2836.59,2026-06-10
+HC-00941,Commercial,Outpatient,2813.65,2026-09-23
+HC-00942,Medicare Advantage,Professional,1055.91,2026-06-10
+HC-00943,Medicaid,Inpatient,4956.53,2026-06-22
+HC-00944,Commercial,Outpatient,2558.98,2026-08-17
+HC-00945,Commercial,Outpatient,5538.79,2026-05-20
+HC-00947,Commercial,Professional,1341.02,2026-02-15
+HC-00948,Medicaid,Professional,152.11,2026-08-23
+HC-00949,Medicaid,Professional,519.31,2026-06-10
+HC-00950,Medicaid,Outpatient,1514.43,2026-05-04
+HC-00951,Medicaid,Professional,253.8,2026-05-21
+HC-00952,Medicare Advantage,Outpatient,1977.86,2026-09-21
+HC-00953,Medicaid,Professional,512.2,2026-11-26
+HC-00954,Commercial,Professional,355.73,2026-04-30
+HC-00955,Commercial,Outpatient,1166.05,2026-10-06
+HC-00956,Commercial,Professional,108.66,2026-09-12
+HC-00957,Commercial,Professional,450.09,2026-11-14
+HC-00958,Commercial,Outpatient,1739.3,2026-06-17
+HC-00959,Commercial,Professional,1676.56,2026-06-25
+HC-00960,Commercial,Professional,344.33,2026-05-10
+HC-00961,Commercial,Professional,680.17,2026-07-23
+HC-00962,Commercial,Outpatient,784.7,2026-08-28
+HC-00963,Commercial,Outpatient,812.15,2026-08-07
+HC-00965,Medicaid,Outpatient,1111.15,2026-02-21
+HC-00966,Medicaid,Outpatient,3587.9,2026-08-02
+HC-00967,Medicaid,Outpatient,1053.15,2026-05-17
+HC-00969,Medicaid,Professional,506.84,2026-01-12
+HC-00970,Medicaid,Professional,187.99,2026-10-03
+HC-00971,Commercial,Professional,1444.09,2026-10-24
+HC-00972,Medicaid,Professional,388.21,2026-10-07
+HC-00973,Medicaid,Professional,752.37,2026-11-15
+HC-00974,Medicaid,Outpatient,1683.44,2026-05-14
+HC-00975,Medicaid,Inpatient,1711.35,2026-04-12
+HC-00976,Medicaid,Outpatient,1341.92,2026-08-18
+HC-00977,Commercial,Professional,473.98,2026-04-10
+HC-00978,Medicare Advantage,Outpatient,592.51,2026-02-21
+HC-00979,Commercial,Outpatient,1856.99,2026-02-26
+HC-00982,Medicare Advantage,Outpatient,700.0,2026-02-13
+HC-00983,Medicaid,Professional,357.44,2026-03-11
+HC-00984,Commercial,Professional,148.91,2026-06-18
+HC-00985,Medicaid,Outpatient,1172.02,2026-03-05
+HC-00989,Commercial,Professional,311.44,2026-09-12
+HC-00991,Commercial,Outpatient,625.46,2026-09-10
+HC-00992,Commercial,Outpatient,2777.88,2026-08-24
+HC-00993,Medicare Advantage,Professional,1097.06,2026-01-28
+HC-00994,Medicare Advantage,Outpatient,1727.05,2026-04-23
+HC-00995,Commercial,Professional,643.38,2026-02-02
+HC-00996,Medicare Advantage,Professional,368.03,2026-10-20
+HC-00997,Medicare Advantage,Outpatient,1219.03,2026-02-07
+HC-00998,Commercial,Outpatient,998.93,2026-11-26
+HC-00999,Medicare Advantage,Professional,310.46,2026-03-30
+HC-01000,Commercial,Professional,1090.03,2026-01-31
+HC-01001,Medicare Advantage,Professional,354.77,2026-07-13
+HC-01004,Medicaid,Professional,1641.13,2026-03-02
+HC-01005,Medicaid,Outpatient,2727.28,2026-08-19
+HC-01006,Commercial,Outpatient,1772.99,2026-05-02
+HC-01008,Commercial,Outpatient,296.47,2026-10-15
+HC-01010,Commercial,Outpatient,1213.01,2026-09-01
+HC-01011,Medicaid,Outpatient,644.63,2026-05-28
+HC-01012,Medicaid,Professional,241.95,2026-05-29
+HC-01013,Commercial,Professional,160.51,2026-06-27
+HC-01014,Medicaid,Professional,588.1,2026-10-27
+HC-01015,Medicaid,Professional,645.47,2026-10-31
+HC-01016,Commercial,Outpatient,2995.26,2026-05-15
+HC-01018,Commercial,Professional,717.26,2026-01-18
+HC-01019,Commercial,Inpatient,3428.12,2026-07-28
+HC-01022,Commercial,Outpatient,5991.41,2026-06-27
+HC-01023,Commercial,Professional,350.04,2026-07-19
+HC-01024,Commercial,Professional,306.89,2026-02-05
+HC-01025,Commercial,Professional,439.01,2026-07-13
+HC-01026,Commercial,Inpatient,2825.27,2026-03-17
+HC-01028,Medicare Advantage,Professional,364.23,2026-03-11
+HC-01029,Commercial,Professional,391.61,2026-04-04
+HC-01031,Commercial,Professional,137.51,2026-07-03
+HC-01032,Commercial,Professional,530.74,2026-06-08
+HC-01033,Commercial,Professional,466.72,2026-09-12
+HC-01034,Commercial,Professional,714.54,2026-07-19
+HC-01038,Medicare Advantage,Professional,622.82,2026-07-20
+HC-01039,Commercial,Outpatient,1023.39,2026-01-31
+HC-01040,Medicare Advantage,Outpatient,1974.61,2026-09-24
+HC-01042,Commercial,Professional,335.49,2026-09-29
+HC-01043,Commercial,Outpatient,874.13,2026-07-12
+HC-01044,Commercial,Professional,65.54,2026-05-22
+HC-01045,Medicare Advantage,Professional,630.36,2026-02-04
+HC-01046,Medicaid,Professional,366.91,2026-07-30
+HC-01047,Medicare Advantage,Inpatient,10941.96,2026-04-22
+HC-01048,Commercial,Professional,305.58,2026-06-03
+HC-01049,Medicare Advantage,Inpatient,5127.29,2026-05-28
+HC-01050,Medicaid,Inpatient,7595.33,2026-03-28
+HC-01051,Medicare Advantage,Professional,459.89,2026-09-04
+HC-01052,Commercial,Outpatient,4437.25,2026-03-21
+HC-01053,Commercial,Outpatient,1354.56,2026-02-24
+HC-01056,Commercial,Professional,183.36,2026-03-23
+HC-01058,Medicare Advantage,Outpatient,1801.18,2026-04-09
+HC-01059,Commercial,Outpatient,1155.98,2026-05-13
+HC-01065,Commercial,Outpatient,1634.17,2026-05-26
+HC-01066,Medicaid,Outpatient,1154.49,2026-11-03
+HC-01067,Medicare Advantage,Professional,221.31,2026-07-28
+HC-01068,Medicaid,Professional,755.29,2026-08-04
+HC-01069,Commercial,Outpatient,1189.77,2026-05-05
+HC-01071,Medicare Advantage,Professional,613.43,2026-10-12
+HC-01072,Medicare Advantage,Professional,229.65,2026-05-13
+HC-01073,Medicare Advantage,Outpatient,940.29,2026-02-02
+HC-01074,Medicare Advantage,Outpatient,1046.98,2026-10-09
+HC-01076,Commercial,Professional,343.18,2026-11-10
+HC-01077,Medicaid,Outpatient,17301.99,2026-11-13
+HC-01078,Commercial,Outpatient,2880.77,2026-11-29
+HC-01079,Commercial,Outpatient,3987.9,2026-10-10
+HC-01080,Commercial,Professional,197.34,2026-05-08
+HC-01081,Commercial,Outpatient,1139.38,2026-03-05
+HC-01082,Medicaid,Outpatient,771.97,2026-04-13
+HC-01083,Medicare Advantage,Professional,695.14,2026-02-28
+HC-01085,Commercial,Professional,197.83,2026-01-09
+HC-01086,Commercial,Outpatient,3058.92,2026-01-17
+HC-01087,Medicaid,Professional,290.75,2026-07-28
+HC-01088,Medicaid,Professional,995.24,2026-06-30
+HC-01089,Medicaid,Professional,1250.0,2026-08-16
+HC-01090,Commercial,Professional,1399.52,2026-06-30
+HC-01091,Medicare Advantage,Professional,423.04,2026-09-22
+HC-01092,Commercial,Outpatient,2019.9,2026-04-28
+HC-01094,Commercial,Outpatient,2555.51,2026-10-08
+HC-01095,Medicare Advantage,Outpatient,1083.39,2026-01-15
+HC-01096,Commercial,Professional,72.51,2026-09-18
+HC-01097,Commercial,Professional,474.63,2026-04-22
+HC-01098,Medicaid,Outpatient,1334.11,2026-11-22
+HC-01099,Commercial,Professional,246.27,2026-10-27
+HC-01100,Medicare Advantage,Outpatient,2173.28,2026-03-08
+HC-01101,Medicaid,Professional,1187.74,2026-08-16
+HC-01102,Medicaid,Outpatient,1046.47,2026-08-25
+HC-01103,Commercial,Professional,143.86,2026-02-24
+HC-01104,Commercial,Outpatient,3059.04,2026-05-30
+HC-01105,Commercial,Inpatient,8293.1,2026-03-26
+HC-01106,Commercial,Outpatient,3539.49,2026-06-03
+HC-01107,Medicaid,Professional,734.21,2026-03-07
+HC-01108,Medicaid,Professional,158.91,2026-06-23
+HC-01109,Commercial,Professional,339.34,2026-11-17
+HC-01110,Commercial,Professional,66.52,2026-06-10
+HC-01111,Medicare Advantage,Professional,399.05,2026-04-30
+HC-01112,Medicaid,Professional,287.55,2026-03-09
+HC-01113,Commercial,Professional,381.16,2026-05-31
+HC-01114,Commercial,Outpatient,928.33,2026-08-17
+HC-01115,Commercial,Professional,262.82,2026-05-11
+HC-01116,Medicare Advantage,Professional,940.67,2026-10-29
+HC-01117,Commercial,Professional,657.5,2026-11-02
+HC-01118,Medicaid,Outpatient,406.4,2026-10-21
+HC-01120,Medicare Advantage,Professional,202.9,2026-05-16
+HC-01122,Commercial,Professional,1109.75,2026-09-27
+HC-01123,Medicare Advantage,Outpatient,2136.19,2026-06-17
+HC-01124,Commercial,Outpatient,1604.1,2026-09-02
+HC-01125,Commercial,Outpatient,1186.2,2026-08-03
+HC-01126,Commercial,Outpatient,1553.33,2026-07-04
+HC-01128,Commercial,Professional,207.41,2026-10-26
+HC-01130,Medicaid,Professional,1044.32,2026-10-07
+HC-01131,Medicaid,Professional,122.04,2026-09-09
+HC-01132,Medicare Advantage,Professional,140.11,2026-04-10
+HC-01133,Commercial,Professional,473.74,2026-10-12
+HC-01134,Medicare Advantage,Professional,264.38,2026-06-02
+HC-01135,Medicare Advantage,Outpatient,9454.33,2026-09-21
+HC-01136,Medicaid,Professional,187.61,2026-04-14
+HC-01137,Medicaid,Professional,992.72,2026-02-10
+HC-01138,Medicare Advantage,Professional,411.78,2026-09-13
+HC-01139,Medicaid,Inpatient,12704.72,2026-06-05
+HC-01140,Commercial,Outpatient,4460.3,2026-05-09
+HC-01141,Medicare Advantage,Professional,275.91,2026-08-05
+HC-01142,Commercial,Outpatient,796.19,2026-03-21
+HC-01143,Medicare Advantage,Inpatient,24528.03,2026-08-16
+HC-01144,Medicaid,Outpatient,2186.44,2026-08-05
+HC-01145,Medicare Advantage,Outpatient,1091.57,2026-06-03
+HC-01148,Medicare Advantage,Professional,845.66,2026-05-13
+HC-01149,Commercial,Outpatient,2367.93,2026-04-14
+HC-01150,Commercial,Inpatient,2306.32,2026-01-18
+HC-01151,Medicaid,Professional,123.53,2026-04-04
+HC-01152,Commercial,Professional,718.1,2026-09-01
+HC-01153,Commercial,Inpatient,9716.96,2026-10-09
+HC-01155,Medicaid,Inpatient,3449.51,2026-10-02
+HC-01156,Commercial,Professional,309.42,2026-10-15
+HC-01157,Commercial,Outpatient,818.41,2026-02-21
+HC-01158,Commercial,Professional,417.55,2026-08-02
+HC-01159,Medicaid,Professional,575.96,2026-07-30
+HC-01161,Commercial,Professional,190.21,2026-08-17
+HC-01162,Commercial,Outpatient,1144.53,2026-11-14
+HC-01163,Medicare Advantage,Professional,519.38,2026-06-09
+HC-01164,Commercial,Professional,586.72,2026-09-15
+HC-01165,Medicaid,Professional,483.81,2026-08-19
+HC-01166,Commercial,Professional,255.12,2026-05-25
+HC-01167,Medicaid,Professional,189.26,2026-05-15
+HC-01168,Medicare Advantage,Inpatient,6064.63,2026-10-23
+HC-01169,Medicaid,Outpatient,3455.67,2026-10-24
+HC-01170,Commercial,Outpatient,1116.85,2026-04-02
+HC-01171,Medicaid,Professional,274.46,2026-05-31
+HC-01172,Medicare Advantage,Outpatient,4441.23,2026-10-16
+HC-01173,Medicare Advantage,Outpatient,437.22,2026-07-22
+HC-01175,Commercial,Outpatient,1353.45,2026-02-06
+HC-01176,Medicare Advantage,Outpatient,584.28,2026-08-02
+HC-01177,Commercial,Outpatient,3547.41,2026-09-18
+HC-01178,Commercial,Outpatient,2034.54,2026-02-15
+HC-01179,Medicaid,Professional,87.53,2026-04-09
+HC-01180,Medicaid,Professional,339.82,2026-05-05
+HC-01181,Commercial,Professional,336.39,2026-06-08
+HC-01182,Medicaid,Outpatient,435.92,2026-03-29
+HC-01183,Medicare Advantage,Outpatient,1965.18,2026-08-18
+HC-01184,Commercial,Professional,233.98,2026-09-28
+HC-01185,Medicare Advantage,Outpatient,1583.1,2026-08-11
+HC-01186,Medicaid,Professional,893.27,2026-02-12
+HC-01187,Commercial,Inpatient,16603.25,2026-03-30
+HC-01188,Commercial,Outpatient,641.46,2026-03-08
+HC-01190,Commercial,Professional,110.08,2026-10-06
+HC-01192,Medicare Advantage,Professional,384.48,2026-08-26
+HC-01193,Medicaid,Professional,485.06,2026-11-24
+HC-01195,Commercial,Professional,440.6,2026-01-18
+HC-01196,Commercial,Outpatient,1475.4,2026-02-10
+HC-01197,Commercial,Professional,716.61,2026-08-22
+HC-01198,Commercial,Outpatient,1136.31,2026-10-16
+HC-01199,Medicare Advantage,Professional,367.57,2026-02-11
+HC-01200,Medicaid,Outpatient,3155.11,2026-06-28
+HC-01202,Medicare Advantage,Professional,236.68,2026-07-22
+HC-01203,Commercial,Outpatient,3266.12,2026-05-27
+HC-01204,Commercial,Professional,618.1,2026-07-05
+HC-01205,Medicare Advantage,Professional,1279.21,2026-03-23
+HC-01206,Medicaid,Professional,544.2,2026-06-07
+HC-01207,Medicaid,Professional,1827.4,2026-03-26
+HC-01208,Medicare Advantage,Professional,127.87,2026-10-14
+HC-01209,Commercial,Professional,495.36,2026-06-12
+HC-01211,Commercial,Professional,278.1,2026-08-01
+HC-01212,Commercial,Professional,521.85,2026-01-22
+HC-01213,Commercial,Outpatient,928.91,2026-06-27
+HC-01215,Medicaid,Professional,270.96,2026-05-15
+HC-01216,Commercial,Professional,352.14,2026-11-13
+HC-01217,Medicaid,Inpatient,1569.84,2026-05-20
+HC-01218,Medicaid,Outpatient,1409.52,2026-07-16
+HC-01219,Medicaid,Outpatient,663.63,2026-06-17
+HC-01220,Commercial,Professional,522.95,2026-09-23
+HC-01221,Medicare Advantage,Outpatient,868.39,2026-02-01
+HC-01222,Commercial,Professional,204.97,2026-01-25
+HC-01224,Medicaid,Professional,813.92,2026-02-28
+HC-01225,Medicare Advantage,Outpatient,953.69,2026-02-15
+HC-01226,Commercial,Professional,201.94,2026-05-21
+HC-01227,Commercial,Inpatient,9553.81,2026-01-11
+HC-01228,Commercial,Professional,258.71,2026-09-12
+HC-01229,Commercial,Professional,370.26,2026-09-07
+HC-01230,Medicare Advantage,Professional,863.53,2026-05-10
+HC-01231,Commercial,Professional,760.69,2026-02-06
+HC-01232,Commercial,Outpatient,1324.92,2026-02-25
+HC-01233,Commercial,Professional,443.76,2026-08-03
+HC-01234,Medicaid,Outpatient,2370.21,2026-09-01
+HC-01235,Commercial,Professional,309.84,2026-05-31
+HC-01236,Commercial,Outpatient,2688.15,2026-08-05
+HC-01237,Commercial,Professional,610.47,2026-11-21
+HC-01238,Medicare Advantage,Professional,132.15,2026-02-27
+HC-01239,Commercial,Professional,330.4,2026-11-29
+HC-01240,Medicaid,Professional,381.62,2026-10-18
+HC-01242,Medicaid,Professional,262.86,2026-04-13
+HC-01243,Medicare Advantage,Professional,688.81,2026-02-23
+HC-01244,Commercial,Outpatient,2925.33,2026-05-09
+HC-01245,Medicaid,Outpatient,1935.68,2026-07-12
+HC-01247,Medicaid,Professional,116.94,2026-10-24
+HC-01248,Commercial,Professional,377.18,2026-02-22
+HC-01249,Commercial,Professional,280.23,2026-05-04
+HC-01250,Commercial,Professional,249.13,2026-07-23
+HC-01251,Medicaid,Professional,683.44,2026-04-26
+HC-01252,Medicaid,Outpatient,1050.37,2026-11-12
+HC-01253,Medicaid,Professional,489.88,2026-05-22
+HC-01254,Commercial,Professional,275.47,2026-01-12
+HC-01257,Medicaid,Professional,216.23,2026-07-05
+HC-01258,Medicaid,Outpatient,542.22,2026-08-11
+HC-01260,Commercial,Professional,590.73,2026-03-22
+HC-01261,Medicaid,Professional,572.2,2026-10-02
+HC-01264,Medicare Advantage,Outpatient,473.13,2026-03-11
+HC-01265,Medicaid,Outpatient,1784.01,2026-04-27
+HC-01267,Medicaid,Outpatient,558.83,2026-05-01
+HC-01269,Commercial,Outpatient,1027.58,2026-05-03
+HC-01270,Medicaid,Outpatient,1142.65,2026-06-27
+HC-01271,Commercial,Outpatient,1182.07,2026-11-20
+HC-01272,Commercial,Professional,550.17,2026-06-13
+HC-01273,Commercial,Outpatient,1658.54,2026-06-24
+HC-01274,Medicare Advantage,Professional,336.56,2026-07-03
+HC-01275,Medicare Advantage,Outpatient,1319.71,2026-06-02
+HC-01276,Commercial,Inpatient,14519.57,2026-10-16
+HC-01278,Medicaid,Professional,543.76,2026-11-14
+HC-01279,Medicaid,Professional,485.56,2026-04-21
+HC-01280,Medicare Advantage,Outpatient,1147.81,2026-04-22
+HC-01282,Medicare Advantage,Professional,1255.3,2026-09-14
+HC-01283,Medicare Advantage,Professional,279.11,2026-04-29
+HC-01284,Medicaid,Professional,228.25,2026-03-05
+HC-01285,Commercial,Outpatient,1605.75,2026-05-30
+HC-01287,Medicare Advantage,Professional,424.37,2026-03-23
+HC-01288,Medicaid,Inpatient,3804.54,2026-05-04
+HC-01289,Commercial,Outpatient,3448.22,2026-01-21
+HC-01290,Commercial,Professional,518.49,2026-02-08
+HC-01291,Medicaid,Professional,253.92,2026-03-09
+HC-01292,Medicare Advantage,Professional,320.92,2026-06-28
+HC-01294,Commercial,Professional,552.64,2026-10-03
+HC-01295,Commercial,Professional,566.49,2026-05-31
+HC-01296,Medicaid,Professional,418.0,2026-02-09
+HC-01297,Commercial,Professional,415.27,2026-07-19
+HC-01299,Commercial,Professional,743.94,2026-04-21
+HC-01300,Medicare Advantage,Professional,385.27,2026-10-13
+HC-01301,Medicaid,Professional,258.59,2026-11-27
+HC-01302,Commercial,Professional,241.24,2026-10-03
+HC-01303,Commercial,Outpatient,787.72,2026-01-11
+HC-01304,Commercial,Professional,454.87,2026-10-08
+HC-01307,Medicaid,Outpatient,1091.76,2026-04-24
+HC-01308,Medicaid,Outpatient,2302.39,2026-07-10
+HC-01309,Commercial,Inpatient,10237.67,2026-10-21
+HC-01310,Commercial,Outpatient,916.46,2026-04-19
+HC-01312,Medicaid,Outpatient,3886.8,2026-04-23
+HC-01314,Medicaid,Professional,507.69,2026-06-05
+HC-01315,Medicare Advantage,Inpatient,3033.17,2026-03-03
+HC-01316,Medicaid,Professional,201.35,2026-03-08
+HC-01317,Commercial,Outpatient,3096.32,2026-11-02
+HC-01318,Medicare Advantage,Outpatient,2647.34,2026-11-15
+HC-01319,Medicare Advantage,Professional,375.79,2026-06-12
+HC-01320,Medicaid,Professional,747.21,2026-08-21
+HC-01322,Commercial,Professional,411.76,2026-05-06
+HC-01323,Commercial,Professional,335.2,2026-08-23
+HC-01324,Commercial,Professional,1008.57,2026-10-16
+HC-01325,Medicaid,Outpatient,1266.14,2026-08-27
+HC-01326,Medicaid,Professional,587.51,2026-09-27
+HC-01327,Medicare Advantage,Professional,719.47,2026-01-30
+HC-01328,Commercial,Professional,375.68,2026-09-21
+HC-01329,Commercial,Professional,748.31,2026-06-07
+HC-01331,Medicare Advantage,Outpatient,834.61,2026-06-10
+HC-01332,Commercial,Inpatient,11921.4,2026-05-11
+HC-01333,Commercial,Professional,446.35,2026-07-10
+HC-01335,Commercial,Professional,199.49,2026-10-29
+HC-01336,Commercial,Professional,728.52,2026-11-16
+HC-01338,Commercial,Professional,220.22,2026-10-25
+HC-01340,Medicare Advantage,Outpatient,1225.72,2026-07-25
+HC-01341,Commercial,Outpatient,3857.04,2026-01-08
+HC-01342,Commercial,Outpatient,1913.62,2026-06-04
+HC-01343,Commercial,Professional,644.45,2026-08-26
+HC-01344,Commercial,Outpatient,2111.66,2026-03-11
+HC-01345,Medicare Advantage,Inpatient,7606.4,2026-11-24
+HC-01346,Medicaid,Outpatient,750.39,2026-09-18
+HC-01347,Commercial,Professional,712.0,2026-05-06
+HC-01349,Commercial,Professional,383.4,2026-08-30
+HC-01350,Medicaid,Professional,140.53,2026-07-28
+HC-01351,Medicaid,Professional,417.6,2026-05-23
+HC-01352,Commercial,Inpatient,8733.45,2026-02-20
+HC-01353,Commercial,Outpatient,842.99,2026-10-02
+HC-01354,Commercial,Professional,396.38,2026-06-01
+HC-01355,Medicaid,Professional,170.65,2026-01-24
+HC-01357,Commercial,Professional,220.81,2026-02-19
+HC-01358,Commercial,Outpatient,1785.47,2026-06-01
+HC-01359,Commercial,Outpatient,1343.15,2026-02-16
+HC-01360,Commercial,Outpatient,1859.96,2026-04-07
+HC-01361,Medicaid,Professional,209.41,2026-11-14
+HC-01362,Medicaid,Outpatient,1130.47,2026-02-06
+HC-01363,Commercial,Inpatient,8463.27,2026-07-09
+HC-01364,Medicaid,Inpatient,11577.24,2026-06-20
+HC-01365,Commercial,Professional,389.86,2026-10-02
+HC-01366,Commercial,Inpatient,2604.44,2026-10-13
+HC-01367,Medicaid,Professional,120.28,2026-11-10
+HC-01368,Commercial,Outpatient,2859.6,2026-02-17
+HC-01369,Medicaid,Outpatient,5708.46,2026-03-27
+HC-01370,Commercial,Outpatient,728.39,2026-06-18
+HC-01371,Commercial,Professional,136.61,2026-10-28
+HC-01373,Commercial,Outpatient,877.46,2026-08-18
+HC-01374,Commercial,Professional,400.27,2026-10-11
+HC-01375,Commercial,Professional,2158.75,2026-05-17
+HC-01376,Commercial,Outpatient,3858.8,2026-03-21
+HC-01377,Medicaid,Outpatient,1936.2,2026-10-01
+HC-01378,Commercial,Inpatient,34179.43,2026-05-02
+HC-01379,Medicare Advantage,Professional,171.6,2026-07-18
+HC-01381,Commercial,Inpatient,3069.9,2026-11-30
+HC-01382,Commercial,Outpatient,1248.33,2026-10-17
+HC-01383,Medicaid,Outpatient,2519.02,2026-11-11
+HC-01385,Commercial,Professional,1292.88,2026-10-24
+HC-01387,Commercial,Professional,400.48,2026-01-12
+HC-01388,Commercial,Professional,2377.27,2026-11-09
+HC-01389,Commercial,Professional,143.89,2026-05-09
+HC-01390,Medicaid,Professional,172.99,2026-04-03
+HC-01391,Medicaid,Outpatient,1218.22,2026-11-07
+HC-01392,Medicaid,Outpatient,1420.48,2026-06-09
+HC-01393,Medicare Advantage,Outpatient,1876.01,2026-07-14
+HC-01394,Commercial,Professional,231.39,2026-08-15
+HC-01395,Medicare Advantage,Professional,439.59,2026-11-23
+HC-01398,Medicaid,Outpatient,1207.48,2026-06-10
+HC-01399,Commercial,Professional,1061.71,2026-07-25
+HC-01400,Medicaid,Professional,668.6,2026-02-18
+HC-01401,Medicaid,Professional,1831.95,2026-01-30
+HC-01402,Medicaid,Professional,314.45,2026-09-23
+HC-01403,Medicare Advantage,Professional,894.59,2026-11-12
+HC-01404,Commercial,Outpatient,592.53,2026-07-20
+HC-01405,Medicare Advantage,Professional,755.91,2026-09-05
+HC-01406,Medicare Advantage,Outpatient,333.54,2026-09-10
+HC-01407,Commercial,Professional,828.09,2026-01-10
+HC-01408,Medicare Advantage,Professional,220.68,2026-04-26
+HC-01410,Medicare Advantage,Outpatient,1762.29,2026-10-02
+HC-01411,Commercial,Outpatient,2575.53,2026-09-16
+HC-01412,Medicaid,Inpatient,2825.13,2026-07-12
+HC-01414,Medicare Advantage,Outpatient,1723.68,2026-10-15
+HC-01415,Commercial,Professional,545.25,2026-11-28
+HC-01416,Commercial,Inpatient,4032.07,2026-08-18
+HC-01417,Medicaid,Inpatient,5870.91,2026-09-30
+HC-01418,Commercial,Outpatient,4412.69,2026-04-21
+HC-01419,Medicaid,Outpatient,635.33,2026-04-16
+HC-01422,Medicare Advantage,Outpatient,2550.62,2026-11-11
+HC-01426,Commercial,Outpatient,1234.39,2026-07-07
+HC-01427,Medicaid,Professional,434.67,2026-02-15
+HC-01428,Medicaid,Outpatient,2916.24,2026-03-08
+HC-01429,Commercial,Outpatient,8536.2,2026-04-04
+HC-01430,Commercial,Professional,531.62,2026-07-13
+HC-01431,Medicaid,Outpatient,4560.38,2026-03-30
+HC-01432,Commercial,Professional,894.25,2026-11-26
+HC-01433,Commercial,Professional,931.59,2026-04-11
+HC-01435,Medicaid,Professional,845.8,2026-08-31
+HC-01436,Commercial,Professional,983.19,2026-08-12
+HC-01437,Medicaid,Outpatient,3867.73,2026-06-14
+HC-01440,Commercial,Professional,218.46,2026-06-18
+HC-01441,Commercial,Professional,543.1,2026-06-25
+HC-01442,Medicaid,Outpatient,2391.34,2026-10-13
+HC-01444,Commercial,Professional,742.07,2026-10-24
+HC-01445,Commercial,Outpatient,481.66,2026-09-18
+HC-01446,Commercial,Professional,377.78,2026-05-01
+HC-01447,Medicaid,Professional,696.97,2026-06-04
+HC-01448,Commercial,Outpatient,2516.77,2026-03-30
+HC-01449,Commercial,Inpatient,10905.05,2026-05-12
+HC-01450,Commercial,Professional,397.49,2026-06-19
+HC-01451,Medicare Advantage,Inpatient,1925.25,2026-03-06
+HC-01453,Medicaid,Outpatient,1756.82,2026-02-27
+HC-01455,Commercial,Outpatient,1649.34,2026-04-27
+HC-01458,Medicaid,Outpatient,791.57,2026-08-28
+HC-01459,Commercial,Professional,133.88,2026-10-04
+HC-01460,Commercial,Professional,190.09,2026-01-08
+HC-01461,Medicaid,Outpatient,3137.41,2026-04-07
+HC-01463,Medicaid,Professional,320.06,2026-11-29
+HC-01464,Medicaid,Professional,342.61,2026-06-25
+HC-01465,Commercial,Outpatient,2769.62,2026-07-26
+HC-01466,Medicaid,Professional,993.48,2026-09-20
+HC-01467,Commercial,Outpatient,1060.05,2026-10-19
+HC-01468,Commercial,Outpatient,3681.01,2026-09-27
+HC-01469,Medicaid,Professional,158.57,2026-09-05
+HC-01470,Commercial,Professional,563.63,2026-07-25
+HC-01471,Commercial,Professional,362.38,2026-04-23
+HC-01473,Commercial,Inpatient,3887.89,2026-04-20
+HC-01474,Commercial,Outpatient,774.26,2026-01-22
+HC-01475,Medicaid,Outpatient,3473.92,2026-01-28
+HC-01477,Medicare Advantage,Professional,554.5,2026-02-02
+HC-01478,Commercial,Inpatient,25314.12,2026-04-20
+HC-01479,Medicare Advantage,Professional,316.02,2026-03-10
+HC-01481,Medicaid,Professional,448.9,2026-09-09
+HC-01482,Commercial,Professional,416.5,2026-08-16
+HC-01484,Commercial,Professional,206.34,2026-08-08
+HC-01486,Medicaid,Professional,134.27,2026-10-08
+HC-01487,Medicaid,Outpatient,1665.79,2026-04-03
+HC-01488,Commercial,Outpatient,3132.4,2026-02-17
+HC-01489,Medicare Advantage,Professional,810.76,2026-08-12
+HC-01490,Medicare Advantage,Professional,372.49,2026-09-27
+HC-01491,Commercial,Outpatient,1823.92,2026-03-08
+HC-01492,Medicaid,Professional,291.2,2026-07-08
+HC-01493,Commercial,Outpatient,3223.5,2026-09-06
+HC-01495,Commercial,Professional,520.21,2026-08-10
+HC-01496,Commercial,Professional,606.2,2026-09-28
+HC-01498,Medicaid,Outpatient,1641.99,2026-03-09
+HC-01500,Commercial,Professional,308.87,2026-01-25
+HC-01501,Commercial,Professional,496.6,2026-07-08
+HC-01503,Medicaid,Outpatient,2333.26,2026-03-08
+HC-01504,Medicare Advantage,Professional,493.39,2026-04-27
+HC-01505,Medicaid,Outpatient,2843.16,2026-11-10
+HC-01508,Commercial,Outpatient,5971.86,2026-07-18
+HC-01510,Commercial,Professional,695.01,2026-04-15
+HC-01511,Medicare Advantage,Inpatient,6771.42,2026-08-15
+HC-01512,Medicaid,Outpatient,1808.81,2026-08-27
+HC-01513,Commercial,Professional,680.31,2026-07-26
+HC-01515,Commercial,Outpatient,2539.92,2026-09-05
+HC-01516,Commercial,Professional,313.0,2026-07-17
+HC-01517,Medicaid,Professional,274.3,2026-09-20
+HC-01518,Medicaid,Outpatient,1365.83,2026-10-04
+HC-01519,Commercial,Inpatient,3232.55,2026-11-20
+HC-01520,Commercial,Outpatient,2335.25,2026-04-10
+HC-01522,Medicaid,Outpatient,2072.32,2026-03-08
+HC-01523,Commercial,Professional,651.65,2026-04-17
+HC-01526,Commercial,Outpatient,391.26,2026-02-19
+HC-01527,Medicaid,Outpatient,4692.78,2026-04-20
+HC-01529,Commercial,Professional,280.94,2026-05-22
+HC-01531,Commercial,Professional,297.24,2026-07-17
+HC-01533,Commercial,Professional,120.95,2026-11-28
+HC-01534,Medicaid,Inpatient,5060.84,2026-10-02
+HC-01535,Medicare Advantage,Outpatient,916.62,2026-06-05
+HC-01536,Commercial,Professional,177.54,2026-06-30
+HC-01537,Medicare Advantage,Outpatient,2992.91,2026-03-23
+HC-01538,Medicaid,Outpatient,481.75,2026-03-22
+HC-01539,Commercial,Professional,376.27,2026-10-13
+HC-01540,Commercial,Professional,231.13,2026-11-03
+HC-01541,Commercial,Outpatient,2062.94,2026-01-29
+HC-01542,Medicaid,Professional,557.75,2026-01-13
+HC-01543,Commercial,Inpatient,5204.03,2026-08-29
+HC-01544,Commercial,Professional,1167.29,2026-11-13
+HC-01546,Commercial,Inpatient,1325.29,2026-07-21
+HC-01547,Commercial,Professional,373.21,2026-02-20
+HC-01548,Medicare Advantage,Outpatient,514.05,2026-11-09
+HC-01549,Commercial,Professional,581.22,2026-11-16
+HC-01550,Commercial,Outpatient,1927.88,2026-11-15
+HC-01552,Medicaid,Outpatient,1165.2,2026-07-13
+HC-01553,Medicaid,Outpatient,453.35,2026-10-06
+HC-01554,Commercial,Professional,270.84,2026-06-30
+HC-01555,Commercial,Outpatient,2038.58,2026-10-22
+HC-01556,Commercial,Professional,349.33,2026-05-03
+HC-01557,Commercial,Professional,260.27,2026-06-30
+HC-01560,Commercial,Outpatient,1248.15,2026-04-29
+HC-01561,Medicare Advantage,Outpatient,2160.32,2026-02-02
+HC-01564,Commercial,Professional,610.05,2026-07-17
+HC-01565,Commercial,Outpatient,1760.64,2026-01-10
+HC-01566,Commercial,Professional,182.87,2026-07-01
+HC-01567,Medicaid,Outpatient,1055.65,2026-03-07
+HC-01568,Commercial,Professional,326.84,2026-05-17
+HC-01569,Commercial,Professional,215.35,2026-02-18
+HC-01570,Commercial,Professional,425.6,2026-11-30
+HC-01573,Commercial,Inpatient,4435.67,2026-04-24
+HC-01575,Commercial,Professional,393.52,2026-08-21
+HC-01576,Commercial,Professional,81.95,2026-03-11
+HC-01577,Medicare Advantage,Professional,582.63,2026-08-04
+HC-01578,Medicaid,Professional,147.92,2026-11-24
+HC-01579,Commercial,Outpatient,1030.19,2026-09-11
+HC-01580,Commercial,Professional,886.88,2026-06-20
+HC-01581,Commercial,Outpatient,470.68,2026-05-29
+HC-01582,Medicaid,Professional,887.55,2026-01-21
+HC-01583,Commercial,Professional,298.11,2026-03-17
+HC-01584,Medicare Advantage,Outpatient,1840.93,2026-03-03
+HC-01585,Medicare Advantage,Outpatient,1172.88,2026-10-07
+HC-01586,Medicaid,Professional,319.74,2026-01-28
+HC-01588,Commercial,Professional,599.45,2026-03-22
+HC-01589,Medicare Advantage,Professional,457.64,2026-06-22
+HC-01590,Commercial,Inpatient,10766.86,2026-02-20
+HC-01592,Medicaid,Professional,349.85,2026-04-06
+HC-01593,Medicare Advantage,Professional,443.23,2026-04-01
+HC-01594,Commercial,Professional,302.27,2026-07-31
+HC-01597,Commercial,Professional,327.91,2026-03-16
+HC-01598,Commercial,Outpatient,959.99,2026-01-29
+HC-01599,Medicare Advantage,Outpatient,1029.19,2026-09-30
+HC-01600,Medicaid,Professional,361.1,2026-04-29
+HC-01602,Commercial,Professional,474.52,2026-10-08
+HC-01603,Commercial,Professional,772.49,2026-05-16
+HC-01604,Commercial,Professional,897.0,2026-05-07
+HC-01605,Commercial,Outpatient,1853.25,2026-09-16
+HC-01606,Commercial,Professional,373.34,2026-04-27
+HC-01609,Medicare Advantage,Outpatient,1329.17,2026-10-25
+HC-01610,Commercial,Professional,103.74,2026-08-20
+HC-01611,Medicare Advantage,Professional,234.18,2026-05-06
+HC-01613,Medicaid,Professional,134.27,2026-10-01
+HC-01615,Commercial,Professional,191.7,2026-10-17
+HC-01618,Commercial,Outpatient,1675.87,2026-05-18
+HC-01619,Commercial,Outpatient,594.62,2026-01-06
+HC-01620,Commercial,Outpatient,2029.78,2026-04-27
+HC-01622,Medicaid,Inpatient,4528.45,2026-09-09
+HC-01623,Medicare Advantage,Professional,874.77,2026-04-01
+HC-01625,Commercial,Outpatient,6692.94,2026-05-21
+HC-01626,Commercial,Professional,456.18,2026-05-30
+HC-01627,Medicare Advantage,Inpatient,7456.94,2026-04-09
+HC-01629,Medicaid,Outpatient,1891.23,2026-09-07
+HC-01630,Medicaid,Professional,4672.57,2026-11-14
+HC-01631,Medicaid,Professional,268.63,2026-06-15
+HC-01632,Commercial,Professional,557.82,2026-05-26
+HC-01633,Medicare Advantage,Outpatient,584.61,2026-02-12
+HC-01634,Medicaid,Inpatient,2072.69,2026-11-14
+HC-01636,Medicare Advantage,Professional,176.02,2026-11-07
+HC-01637,Medicare Advantage,Professional,929.92,2026-04-03
+HC-01638,Medicaid,Professional,235.28,2026-11-16
+HC-01639,Medicaid,Outpatient,3333.39,2026-06-22
+HC-01640,Medicaid,Professional,1547.14,2026-10-21
+HC-01641,Medicaid,Outpatient,4740.54,2026-07-21
+HC-01643,Commercial,Inpatient,10544.84,2026-03-16
+HC-01644,Medicaid,Inpatient,3227.19,2026-08-05
+HC-01645,Commercial,Professional,483.86,2026-05-05
+HC-01646,Commercial,Professional,1075.57,2026-06-03
+HC-01647,Commercial,Professional,926.13,2026-09-25
+HC-01649,Medicaid,Professional,180.43,2026-10-08
+HC-01651,Medicaid,Professional,539.52,2026-07-03
+HC-01652,Commercial,Outpatient,1141.75,2026-10-28
+HC-01653,Commercial,Professional,1800.97,2026-05-09
+HC-01654,Commercial,Inpatient,12593.02,2026-09-24
+HC-01655,Commercial,Professional,158.94,2026-06-26
+HC-01656,Commercial,Outpatient,4404.02,2026-10-20
+HC-01658,Medicaid,Professional,466.47,2026-03-13
+HC-01660,Commercial,Inpatient,34776.06,2026-07-23
+HC-01661,Commercial,Professional,186.34,2026-06-17
+HC-01662,Medicaid,Outpatient,1635.59,2026-07-23
+HC-01663,Medicare Advantage,Outpatient,3591.11,2026-05-19
+HC-01664,Commercial,Professional,206.01,2026-05-16
+HC-01665,Medicaid,Professional,119.36,2026-06-11
+HC-01667,Medicare Advantage,Professional,357.83,2026-11-24
+HC-01668,Medicaid,Professional,243.84,2026-06-28
+HC-01669,Commercial,Professional,437.53,2026-02-20
+HC-01670,Medicaid,Outpatient,3222.66,2026-06-25
+HC-01671,Commercial,Outpatient,619.23,2026-05-11
+HC-01672,Medicaid,Outpatient,1495.3,2026-02-02
+HC-01673,Medicaid,Outpatient,4137.65,2026-08-13
+HC-01674,Commercial,Outpatient,3332.66,2026-10-29
+HC-01675,Medicare Advantage,Professional,201.93,2026-01-19
+HC-01676,Medicaid,Professional,525.53,2026-10-19
+HC-01677,Commercial,Inpatient,4296.45,2026-10-23
+HC-01679,Commercial,Professional,409.56,2026-07-04
+HC-01680,Medicaid,Professional,362.63,2026-08-06
+HC-01681,Commercial,Professional,1016.96,2026-09-19
+HC-01683,Commercial,Professional,353.49,2026-10-05
+HC-01684,Medicaid,Professional,422.96,2026-03-10
+HC-01685,Commercial,Professional,417.02,2026-01-12
+HC-01686,Commercial,Outpatient,1899.7,2026-05-06
+HC-01687,Commercial,Professional,477.74,2026-05-07
+HC-01688,Medicare Advantage,Professional,442.08,2026-11-23
+HC-01690,Medicare Advantage,Outpatient,1427.99,2026-01-19
+HC-01692,Medicaid,Professional,302.9,2026-11-24
+HC-01694,Medicaid,Professional,1413.52,2026-07-21
+HC-01695,Commercial,Professional,598.67,2026-01-11
+HC-01696,Commercial,Professional,325.87,2026-10-29
+HC-01697,Medicare Advantage,Outpatient,3620.08,2026-02-13
+HC-01698,Medicare Advantage,Professional,728.3,2026-08-31
+HC-01699,Medicaid,Outpatient,712.81,2026-03-23
+HC-01701,Medicaid,Professional,532.42,2026-11-16
+HC-01702,Commercial,Outpatient,2684.35,2026-11-26
+HC-01703,Medicare Advantage,Professional,680.27,2026-10-09
+HC-01704,Commercial,Inpatient,4022.78,2026-11-08
+HC-01705,Commercial,Inpatient,4724.04,2026-03-10
+HC-01706,Commercial,Professional,181.59,2026-09-17
+HC-01707,Commercial,Professional,515.44,2026-08-27
+HC-01708,Medicaid,Outpatient,1025.47,2026-09-23
+HC-01709,Medicaid,Outpatient,516.94,2026-09-20
+HC-01710,Medicaid,Professional,781.52,2026-05-04
+HC-01711,Medicare Advantage,Inpatient,10804.2,2026-05-04
+HC-01712,Medicaid,Professional,388.15,2026-03-30
+HC-01713,Commercial,Outpatient,497.7,2026-09-27
+HC-01715,Commercial,Inpatient,5791.34,2026-10-22
+HC-01716,Commercial,Professional,626.15,2026-03-24
+HC-01717,Commercial,Professional,443.06,2026-09-03
+HC-01718,Medicaid,Inpatient,5764.5,2026-04-20
+HC-01719,Medicaid,Professional,986.9,2026-10-15
+HC-01720,Commercial,Professional,293.99,2026-06-08
+HC-01721,Commercial,Inpatient,2698.17,2026-08-23
+HC-01722,Medicare Advantage,Outpatient,392.68,2026-05-14
+HC-01723,Commercial,Professional,472.58,2026-04-09
+HC-01724,Commercial,Outpatient,1172.1,2026-04-14
+HC-01725,Medicare Advantage,Professional,130.42,2026-04-15
+HC-01726,Commercial,Professional,805.96,2026-08-24
+HC-01727,Commercial,Professional,174.32,2026-09-13
+HC-01728,Commercial,Professional,320.06,2026-05-22
+HC-01729,Commercial,Professional,540.25,2026-06-30
+HC-01730,Commercial,Professional,353.28,2026-02-11
+HC-01731,Medicaid,Inpatient,2379.39,2026-02-07
+HC-01732,Commercial,Professional,341.14,2026-08-05
+HC-01733,Medicaid,Professional,468.9,2026-11-05
+HC-01734,Medicare Advantage,Professional,253.76,2026-05-30
+HC-01735,Commercial,Inpatient,3368.21,2026-07-30
+HC-01736,Commercial,Professional,148.75,2026-05-09
+HC-01737,Commercial,Inpatient,6716.47,2026-06-17
+HC-01739,Commercial,Professional,730.11,2026-04-10
+HC-01740,Medicaid,Professional,401.98,2026-03-23
+HC-01741,Commercial,Professional,538.09,2026-02-17
+HC-01742,Commercial,Professional,916.66,2026-05-21
+HC-01744,Commercial,Outpatient,3969.81,2026-04-20
+HC-01745,Medicaid,Professional,114.96,2026-04-12
+HC-01746,Medicaid,Professional,616.8,2026-02-16
+HC-01747,Medicare Advantage,Professional,574.99,2026-04-29
+HC-01748,Commercial,Professional,123.91,2026-10-10
+HC-01749,Commercial,Outpatient,1536.48,2026-01-19
+HC-01750,Medicaid,Professional,424.09,2026-01-16
+HC-01751,Medicaid,Outpatient,1121.87,2026-09-05
+HC-01752,Medicaid,Outpatient,943.92,2026-09-08
+HC-01753,Commercial,Professional,445.76,2026-07-24
+HC-01756,Commercial,Inpatient,4673.32,2026-10-21
+HC-01757,Commercial,Professional,371.66,2026-03-28
+HC-01758,Commercial,Outpatient,977.39,2026-02-08
+HC-01759,Medicaid,Professional,1182.79,2026-11-05
+HC-01760,Commercial,Professional,529.46,2026-08-14
+HC-01761,Medicaid,Professional,280.07,2026-04-29
+HC-01762,Commercial,Professional,308.46,2026-11-27
+HC-01763,Commercial,Outpatient,1415.38,2026-06-23
+HC-01764,Medicaid,Professional,434.82,2026-08-07
+HC-01766,Medicare Advantage,Outpatient,827.65,2026-05-11
+HC-01767,Commercial,Outpatient,4050.53,2026-09-26
+HC-01768,Medicare Advantage,Inpatient,37265.38,2026-06-06
+HC-01769,Medicare Advantage,Professional,124.79,2026-01-15
+HC-01770,Commercial,Professional,130.79,2026-10-14
+HC-01771,Commercial,Professional,197.96,2026-09-08
+HC-01772,Commercial,Outpatient,2558.13,2026-04-20
+HC-01774,Medicare Advantage,Professional,401.52,2026-01-09
+HC-01776,Medicaid,Professional,393.97,2026-01-05
+HC-01778,Commercial,Outpatient,628.24,2026-02-01
+HC-01779,Medicare Advantage,Professional,316.6,2026-05-21
+HC-01780,Medicaid,Professional,295.32,2026-08-25
+HC-01781,Medicare Advantage,Professional,516.27,2026-03-04
+HC-01783,Medicare Advantage,Outpatient,1299.1,2026-11-17
+HC-01784,Medicaid,Professional,324.01,2026-09-05
+HC-01785,Medicare Advantage,Professional,1065.04,2026-03-02
+HC-01786,Commercial,Professional,145.8,2026-10-28
+HC-01788,Commercial,Inpatient,3010.28,2026-05-21
+HC-01790,Medicare Advantage,Outpatient,582.3,2026-05-27
+HC-01791,Commercial,Professional,241.81,2026-10-03
+HC-01792,Medicaid,Professional,506.87,2026-07-27
+HC-01793,Medicaid,Outpatient,1803.73,2026-07-08
+HC-01794,Commercial,Inpatient,2374.99,2026-09-16
+HC-01796,Commercial,Professional,454.29,2026-06-30
+HC-01798,Medicaid,Outpatient,1458.88,2026-11-02
+HC-01799,Medicaid,Professional,388.35,2026-08-04
+HC-01800,Commercial,Professional,617.78,2026-04-03
